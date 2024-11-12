@@ -1,7 +1,7 @@
 
 ---
 
-# 7lbd ("Seven Layer Bean Dip") Architecture Documentation
+# 7lbd ("Seven Layer Bean Dip") Architecture
 
 ## Overview
 
