@@ -246,7 +246,7 @@ mkdir -p public/js/guacamole
 - Install required packages:
 
   ```bash
-  npm install express http crypto guacamole-lite
+  npm install express http guacamole-lite crypto path fs
   ```
 
 ### 5. Test the Code
