@@ -64,8 +64,6 @@
 
 ![out](https://github.com/user-attachments/assets/c80958e3-4266-4b68-b7e3-a0707fe18437)
 
-*Replace `path/to/7lbd_architecture.png` with the actual path to your image in the repository.*
-
 ---
 
 ## Data Flow and Interactions
