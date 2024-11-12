@@ -1,7 +1,4 @@
 
-![out](https://github.com/user-attachments/assets/c80958e3-4266-4b68-b7e3-a0707fe18437)
-Apologies for the oversight earlier. Below is the documentation in **Markdown** format, suitable for your GitHub wiki. Since you already have the diagram in PNG format, I've included a placeholder for the image.
-
 ---
 
 # 7lbd ("Seven Layer Bean Dip") Architecture Documentation
@@ -65,7 +62,7 @@ Apologies for the oversight earlier. Below is the documentation in **Markdown** 
 
 ### Architecture Diagram
 
-![7lbd System Architecture](path/to/7lbd_architecture.png)
+![out](https://github.com/user-attachments/assets/c80958e3-4266-4b68-b7e3-a0707fe18437)
 
 *Replace `path/to/7lbd_architecture.png` with the actual path to your image in the repository.*
 
