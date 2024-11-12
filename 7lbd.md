@@ -270,10 +270,3 @@ mkdir -p public/js/guacamole
 - **License**: Specify the license under which 7lbd is released (e.g., MIT, GPL).
 - **Contributions**: Outline how others can contribute to the project.
 
----
-
-*Note: Adjust any paths, URLs, or references to match your specific project structure and repository.*
-
----
-
-Feel free to copy this Markdown-formatted documentation into your GitHub wiki. If you have any questions or need further assistance, please let me know!
