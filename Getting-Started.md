@@ -7,16 +7,22 @@
 ### On cluster nodes
 - Virtualization must be enabled
 - qemu-kvm
+- samba must be installed, but not configured or running
+- container support (apptainer or similar)
 - node.js
 - Slurm spank plugin support
 ## Quick Start Guide
-```bash
-# Quick installation command
-npm install your-package
+It is highly recommended that you follow the following steps to create a working 7lbd system. There are many pieces to this system, and it is best to work on it one layer at a time.   Each step will make the project more complete and more secure.  It is recommended to start this project manually running each piece from a cluster node interactively until the instructions recommend that it is time to start using Open OnDemand or Slurm.
+### Get windows running
+- Create a Windows VM with the minimum requirements
+- Make a read-only copy of the Windows VM available to your cluster nodes and make an qemu overlay file
+- Get the read-only Windows VM running on your cluster node from a qemu-kvm command line.
+- Connect to the Windows VM via RDP to verify RDP functionality.  Use Remmina or similar.
+### Get guacamole working
+- Download guacd docker container.  Convert as needed and get running on cluster node
+- Run 7lbd_server.js on cluster node.  Test guacamole functionality by connecting directly to the 7lbd_server.js on the compute node.
+- Test 7lbd_server.js functionality by connecting through Open OnDemand reverse proxy
 
-# Basic usage example
-import { YourPackage } from 'your-package'
-```
 
 ## Basic Concepts
 - Core concept 1: Brief explanation
