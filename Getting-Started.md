@@ -18,8 +18,8 @@ It is highly recommended that you use the following steps to create a working 7l
 - Connect to the Windows VM via RDP to verify RDP functionality.  Use Remmina or similar.
 ### Get guacamole working
 - Download guacd docker container.  Convert as needed and get running on cluster node.
-- Build the 7lbd Guacamole client.
-- Run insecure_test_server.js on cluster node.  Test guacamole functionality by connecting directly to the insecure_test_server.js on the compute node.
+- Build the 7lbd Guacamole client and server.
+- Run insecure_test_server.sh on cluster node.  Test guacamole functionality by connecting directly to the insecure server started on the compute node.
 - Test remote access by accessing insecure_test_server.js through the Open OnDemand reverse proxy.
 ### Get samba working (optional)
 It is not necessary to get samba working in order to test Guacamole.  It is however, much easier to test issues with samba running as an unprivileged user before running it in a network namespace.
