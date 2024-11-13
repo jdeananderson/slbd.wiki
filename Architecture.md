@@ -49,12 +49,6 @@
 
 ---
 
-### Architecture Diagram
-
-![out](https://github.com/user-attachments/assets/c80958e3-4266-4b68-b7e3-a0707fe18437)
-
----
-
 ## Data Flow and Interactions
 
 ### 1. User Authentication and Job Submission
