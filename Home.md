@@ -29,3 +29,5 @@ npm install your-package
 import { feature } from 'your-package'
 feature.doSomething()
 ```
+## License Information
+[Include license text or link]
