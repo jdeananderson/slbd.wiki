@@ -1,5 +1,3 @@
-# Getting Started
-
 ## Prerequisites
 
 ### On the OnDemand Server
