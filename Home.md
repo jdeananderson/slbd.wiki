@@ -13,5 +13,8 @@
 - Utilize Apache Guacamole to provide RDP access over the web, through an already existing Open OnDemand reverse proxy, without client-side software.
 - Windows VM has access to user files on host cluster node, but no other network access.
 
+## Getting started
+The getting started guide walks a systems administrator though a process of installing and testing all of the vital components of the 7lbd project without any of the security or Open OnDemand features included.  It simply allows a technology preview to see if the performance and features of the system matches expectations before spending the time to complete the necessary security and Open OnDemand integration tasks.
+
 ## License Information
 [Include license text or link]
