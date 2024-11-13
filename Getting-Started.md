@@ -25,8 +25,8 @@ It is highly recommended that you follow the following steps to create a working
 ### Get samba working
 It is not necessary to get samba working in order to test Guacamole.  It is however, much easier to test issues with samba running as an unprivileged user before running it in a network namespace.
 - Install smbd on cluster node(s).  It does not need any services running on the cluster node.
-- Alter start_samba.sh.erb to include relevant shares and try running the commands from the script to start the samba server
-- RDP/VNC to Windows VM and attempt to connect to configured shares by UNC path.
+- Use the insecure_smbd_test.sh to create a test share from /tmp on the host and verify that it can be accessed from the Windows VM.
+
 
 
 
