@@ -10,7 +10,7 @@
 ## Features
 - Run Windows VMs on cluster nodes and make interactive sessions available through Open OnDemand.
 - Utilize Apache Guacamole to provide RDP access over the web, improving performance over VNC and maintaining security without client-side software.
-- Have access to user files on host cluster node, but no other network access.
+- Windows VM has access to user files on host cluster node, but no other network access.
 
 ## License Information
 [Include license text or link]
