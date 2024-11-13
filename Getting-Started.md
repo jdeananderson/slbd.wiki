@@ -20,7 +20,7 @@ It is highly recommended that you use the following steps to create a working 7l
 - Download guacd docker container.  Convert as needed and get running on cluster node
 - Run insecure_test_server.js on cluster node.  Test guacamole functionality by connecting directly to the insecure_test_server.js on the compute node.
 - Test remote access by accessing insecure_test_server.js through the Open OnDemand reverse proxy
-### Get samba working
+### Get samba working (optional)
 It is not necessary to get samba working in order to test Guacamole.  It is however, much easier to test issues with samba running as an unprivileged user before running it in a network namespace.
 - Install smbd on cluster node(s).  It does not need any services running on the cluster node.
 - Use the insecure_smbd_test.sh to create a test share from /tmp on the host and verify that it can be accessed from the Windows VM.
