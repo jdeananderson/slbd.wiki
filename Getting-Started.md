@@ -2,12 +2,13 @@
 
 ### On the OnDemand Server
 - Open OnDemand Server with Slurm scheduler
+- Slurm spank plugin support
 
 ### On cluster nodes
 - Virtualization must be enabled
 - qemu-kvm
 - node.js
-
+- Slurm spank plugin support
 ## Quick Start Guide
 ```bash
 # Quick installation command
