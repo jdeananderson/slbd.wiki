@@ -3,12 +3,12 @@
 ## Prerequisites
 
 ### On the OnDemand Server
-Open OnDemand Server with Slurm scheduler
+- Open OnDemand Server with Slurm scheduler
 
 ### On cluster nodes
-Virtualization must be enabled
-Qemu-kvm must be installed
-Node.js
+- Virtualization must be enabled
+- qemu-kvm
+- node.js
 
 - Minimum system requirements
 - Required knowledge or skills
