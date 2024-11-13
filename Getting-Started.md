@@ -23,6 +23,7 @@ It is highly recommended that you follow the following steps to create a working
 - Run insecure_test_server.js on cluster node.  Test guacamole functionality by connecting directly to the insecure_test_server.js on the compute node.
 - Test remote access by accessing insecure_test_server.js through the Open OnDemand reverse proxy
 ### Get samba working
+It is not necessary to get samba working in order to test Guacamole.  It is however, much easier to test issues with samba running as an unprivileged user before running it in a network namespace.
 - Install smbd on cluster node(s).  It does not need any services running on the cluster node.
 - Alter start_samba.sh.erb to include relevant shares and try running the commands from the script to start the samba server
 - RDP/VNC to Windows VM and attempt to connect to configured shares by UNC path.
