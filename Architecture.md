@@ -80,7 +80,7 @@
 ---
 
 ## Security Measures
-See the[[security page|Security]] for a full discussion of network namespaces, authentication, etc.
+See the [[security page|Security]] for a full discussion.
 
 
 ---
