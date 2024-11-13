@@ -20,14 +20,6 @@
 - Key feature 2
 - Key feature 3
 
-## Quick Start
-```bash
-# Quick installation command
-npm install your-package
 
-# Basic usage example
-import { feature } from 'your-package'
-feature.doSomething()
-```
 ## License Information
 [Include license text or link]
