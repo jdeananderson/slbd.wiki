@@ -10,9 +10,6 @@
 - qemu-kvm
 - node.js
 
-- Minimum system requirements
-- Required knowledge or skills
-
 ## Quick Start Guide
 ```bash
 # Quick installation command
