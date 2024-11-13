@@ -1,5 +1,20 @@
 # Security
 
+- **Network Isolation**
+
+  - The network namespace prevents processes from reaching outside networks.
+  - Only `7lbd_server.js` listens on an external port, secured via the Spank plugin.
+
+- **Authentication**
+
+  - Open OnDemand's 2FA ensures only authorized access.
+  - Each session uses a randomly generated password.
+
+- **File Access Control**
+
+  - SMBD server shares are accessible only within the namespace.
+  - Windows VM accesses files as the user's identity.
+
 ## Security Model
 - Overview of security architecture
 - Trust boundaries
