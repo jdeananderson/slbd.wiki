@@ -11,7 +11,8 @@
 ## Features
 - Run Windows VMs on cluster nodes and make interactive sessions available through Open OnDemand.
 - Utilize Apache Guacamole to provide RDP access over the web, through an already existing Open OnDemand reverse proxy, without client-side software.
-- Windows VM has access to user files on host cluster node, but no other network access.
+- The Windows VM, guacamole processes, and the integrated samba server all run in a network namespace, limiting job network traffic to job processes only.  
+- User files on host are available through the integrated samba server, and a single hole in the network namespace is provided for an incoming guacamole connection through the Open OnDemand reverse proxy.
 
 ## Getting started
 The [[getting started guide|Getting Started]] walks a systems administrator though the process of installing and testing all vital components of the 7lbd project without any of the security or Open OnDemand features included.  It simply allows a technology preview to see if the performance and features of the system matches expectations before spending the time to complete the necessary security and Open OnDemand integration tasks.
