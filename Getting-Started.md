@@ -2,10 +2,10 @@
 
 ## Prerequisites
 
-###On the OnDemand Server
+### On the OnDemand Server
 Open OnDemand Server with Slurm scheduler
 
-###On cluster nodes
+### On cluster nodes
 Virtualization must be enabled
 Qemu-kvm must be installed
 Node.js
