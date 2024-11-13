@@ -2,6 +2,8 @@
 
 ## Prerequisites
 - List of required software, tools, and dependencies
+* Open OnDemand Server using Slurm
+* 
 - Minimum system requirements
 - Required knowledge or skills
 
