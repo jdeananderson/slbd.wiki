@@ -31,8 +31,5 @@ It is not necessary to get samba working in order to test Guacamole.  It is howe
 - Add entry for samba server in Windows VM hosts file
 - Add mapped drives for Windows user
 
-## Basic Concepts
-- Core concept 1: Brief explanation
-- Core concept 2: Brief explanation
-- Core concept 3: Brief explanation
+
 
