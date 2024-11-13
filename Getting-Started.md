@@ -20,8 +20,8 @@ It is highly recommended that you follow the following steps to create a working
 - Connect to the Windows VM via RDP to verify RDP functionality.  Use Remmina or similar.
 ### Get guacamole working
 - Download guacd docker container.  Convert as needed and get running on cluster node
-- Run 7lbd_server.js on cluster node.  Test guacamole functionality by connecting directly to the 7lbd_server.js on the compute node.
-- Test 7lbd_server.js functionality by connecting through Open OnDemand reverse proxy
+- Run insecure_test_server.js on cluster node.  Test guacamole functionality by connecting directly to the insecure_test_server.js on the compute node.
+- Test remote access by accessing insecure_test_server.js through the Open OnDemand reverse proxy
 ### Get samba working
 - Install smbd on cluster node(s).  It does not need any services running on the cluster node.
 - Alter start_samba.sh.erb to include relevant shares and try running the commands from the script to start the samba server
