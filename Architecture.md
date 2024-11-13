@@ -2,15 +2,6 @@
 ## Overview
 
 **7lbd** allows users to launch and access a Microsoft Windows Desktop via Open OnDemand without requiring additional Windows infrastructure. It treats Microsoft Windows as "just another Open OnDemand application," similar to JupyterLab, MATLAB, or VSCode, and provides users with access to their files in a secure and isolated environment.
-
----
-
-## Background
-
-- **Objective**: Run Windows VMs on cluster nodes and make interactive sessions available through Open OnDemand.
-- **Challenge**: Traditional methods like VNC provided poor performance for Windows desktops.
-- **Solution**: Utilize Apache Guacamole to provide RDP access over the web, improving performance and maintaining security without client-side software.
-
 ---
 
 ## System Architecture
