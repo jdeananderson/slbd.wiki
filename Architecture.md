@@ -44,7 +44,7 @@
          - Handles WebSocket connections from the user's browser.
          - Communicates with `guacd`.
      - **Spank Plugin (Slurm)**
-       - Runs certain job components with elevated privileges.
+       - Temporarily runs certain job components with elevated privileges.
        - Opens a random port for communication outside the namespace.
 
 ---
