@@ -5,10 +5,10 @@ Windows 11 ISO
 A machine with virt-manager installed
 
 Inside virt-manager, the following are adequate for a minimum install:
-*Memory: 8192
-*CPUs:  4
-*Disk Image: 64G
-*Virtual network 'default': NAT
+* Memory: 8192
+* CPUs:  4
+* Disk Image: 64G
+* Virtual network 'default': NAT
 
 Select languages, and install.
 Select the version of Windows you want to run.
