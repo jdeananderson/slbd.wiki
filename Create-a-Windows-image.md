@@ -17,9 +17,12 @@ Select the version of Windows you want to run.
 * N versions do not have some of the media players and other media-related software.
 * Enterprise has options for active directory, and group policy.
 
-Custom Install Windows only
-Select "allocated space" hard drive created earlier
-Install
-Select country or region
-Select keyboard layout
+Continue through the install process:
+* Custom Install Windows only
+* Select "allocated space" hard drive created earlier
+* Install
+* Select country or region
+* Select keyboard layout
+* Name your machine
+* 
 
