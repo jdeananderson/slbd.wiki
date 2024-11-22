@@ -9,8 +9,8 @@ Inside virt-manager, the following are adequate for a minimum install:
 * CPUs:  4
 * Disk Image: 64G
 * Virtual network 'default': NAT
-
-Select languages, and install.
+Boot the VM from the installation disk
+* Select languages, and install.
 
 Select the version of Windows you want to run.
 * You will need Professional if you want more than 64 cores.  
