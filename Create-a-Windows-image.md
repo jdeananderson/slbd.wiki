@@ -11,6 +11,7 @@ Inside virt-manager, the following are adequate for a minimum install:
 * Virtual network 'default': NAT
 
 Select languages, and install.
+
 Select the version of Windows you want to run.
 * You will need Professional if you want more than 64 cores.  
 * N versions do not have some of the media players.
