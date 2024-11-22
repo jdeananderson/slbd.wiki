@@ -12,9 +12,9 @@ Inside virt-manager, the following are adequate for a minimum install:
 
 Select languages, and install.
 Select the version of Windows you want to run.
-*You will need Professional if you want more than 64 cores.  
-*N versions do not have some of the media players.
-*Enterprise has options for active directory, and group policy.
+* You will need Professional if you want more than 64 cores.  
+* N versions do not have some of the media players.
+* Enterprise has options for active directory, and group policy.
 
 Custom Install Windows only
 Select "allocated space" hard drive created earlier
