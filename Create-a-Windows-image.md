@@ -31,5 +31,5 @@ Your installer will now go to a screen that will finally say that it couldn't fi
 * Who is going to use this device?  This is the username that every user will be sharing.  Choose something appropriate.  Don't complicate the usernames with characters or punctuation that migh2 confuse scripts.
 *Enter a password.  This password will be the password for your image when not changed by Open OnDemand jobs.  You can change it later from inside the OS if needed.
 * Choose privacy settings
-* Updates will be applied
+* Updates will be applied.  This may take a long time.
 
