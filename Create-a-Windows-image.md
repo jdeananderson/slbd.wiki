@@ -35,4 +35,4 @@ If your VM does not have internet access, it will now go to a screen that will f
 * Machine will reboot and will finally come up with a login prompt.
 * Log in using username and password set earlier.
 
-
+* Create a standard user account.  This will be the account that all of the standard users will use when they use the machine.  The password set for this account will be used any time the VM is booted without the SMBIOS flags used by the OnDemand job to tell the VM to change the password of this user at boot.  Make sure to log in as this user and set sane settings and defaults for this account.  These settings and defaults will be shared by everyone using this image.
