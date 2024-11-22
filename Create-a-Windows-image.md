@@ -28,8 +28,8 @@ If your VM does not have internet access, it will now go to a screen that will f
 * Do NOT press retry.  There is no network.
 * Press Shift+F10.  This will bring up a command prompt.
 * In the command prompt type oobe\bypassnro.  This will send you back to selecting your country of region.  Go through those prompts again, except this time it will not require Internet.
-* Who is going to use this device?  This is the username that every user will be sharing.  Choose something appropriate.  Don't complicate the usernames with characters or punctuation that migh2 confuse scripts.
-*Enter a password.  This password will be the password for your image when not changed by Open OnDemand jobs.  You can change it later from inside the OS if needed.
+* Who is going to use this device?  This is the username of the administrative account on the machine.  Choose something appropriate. 
+* Enter a password.  This is the administrator password used to install software, etc on the image.  You can change it later from inside the OS if needed.
 * Choose privacy settings
 * Updates will be applied.  This may take a long time.
 * Machine will reboot and will finally come up with a login prompt.
