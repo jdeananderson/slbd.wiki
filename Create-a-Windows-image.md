@@ -24,10 +24,10 @@ Continue through the install process:
 * Select country or region
 * Select keyboard layout
 * Name your machine
-Your installer will now go to a screen that will finally say that it couldn't find internet access.  Retry?
+If your VM does not have internet access, it will now go to a screen that will finally say that it couldn't find internet access.  Retry?
 * Do NOT press retry.  There is no network.
 * Press Shift+F10.  This will bring up a command prompt.
-* In the command prompt type oobe\bypassnro.  This will send you back to selecting your country of region.  Go through those prompts again, except this time it will go through.
+* In the command prompt type oobe\bypassnro.  This will send you back to selecting your country of region.  Go through those prompts again, except this time it will not require Internet.
 * Who is going to use this device?  This is the username that every user will be sharing.  Choose something appropriate.  Don't complicate the usernames with characters or punctuation that migh2 confuse scripts.
 *Enter a password.  This password will be the password for your image when not changed by Open OnDemand jobs.  You can change it later from inside the OS if needed.
 * Choose privacy settings
