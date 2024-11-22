@@ -19,3 +19,7 @@ Select the version of Windows you want to run.
 
 Custom Install Windows only
 Select "allocated space" hard drive created earlier
+Install
+Select country or region
+Select keyboard layout
+
