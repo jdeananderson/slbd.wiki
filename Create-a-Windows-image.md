@@ -32,4 +32,7 @@ Your installer will now go to a screen that will finally say that it couldn't fi
 *Enter a password.  This password will be the password for your image when not changed by Open OnDemand jobs.  You can change it later from inside the OS if needed.
 * Choose privacy settings
 * Updates will be applied.  This may take a long time.
+* Machine will reboot and will finally come up with a login prompt.
+* Log in using username and password set earlier.
+
 
