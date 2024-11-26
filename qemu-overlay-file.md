@@ -1,0 +1,3 @@
+Part of keeping Windows management easy for 7lbd is only maintaining one base image, and having all of the users have their own, temporary copy of their changes to that image.  That is what the overlay file is. All of the Windows machines will all be identical when they boot, and any changes made to that machine will be saved in the overlay file.  It would be possible to create an overlay file that could last over multiple jobs, but realize that once you update your base image, the overlay files you have saved will not work with that new base image.
+
+qemu-img create -f qcow2 -b /apps/directory/containing/windows_image.qcow2 -F qcow2 /temp/location/for/overlay_image.qcow2
