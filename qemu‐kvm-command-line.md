@@ -2,6 +2,28 @@
 
 This document breaks down each component of the QEMU command used to launch Windows virtual machines in our environment.
 
+```bash
+# Launch QEMU
+/usr/libexec/qemu-kvm \
+    -name guest=${USER}_${job_uuid}_win11 \
+    -machine pc-q35-rhel9.4.0 \
+    -smbios file=${script_path}/smbios_data.bin \
+    -drive if=pflash,format=raw,readonly=on,file=/usr/share/edk2/ovmf/OVMF_CODE.fd \
+    -device ich9-ahci,id=sata_controller \
+    -drive file=${JOB_TMP_DIR}/overlay_image.qcow2,format=qcow2,if=none,id=drive0 \
+    -device ide-hd,drive=drive0,bus=sata_controller.0 \
+    -m 8G \
+    -cpu max \
+    -smp 5 \
+    -device virtio-net-pci,netdev=net0 \
+    -netdev user,id=net0,net=169.254.100.0/24,dhcpstart=169.254.100.15,host=169.254.100.2,hostfwd=tcp::3389-:3389 \
+    -boot c \
+    -vnc unix:${JOB_TMP_DIR}/vnc.socket,lossy=on,non-adaptive=on \
+    -rtc base=localtime \
+    -usb -device usb-tablet
+
+```
+
 ## Base Command
 ```bash
 /usr/libexec/qemu-kvm
