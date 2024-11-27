@@ -75,7 +75,7 @@ Allocates 8 gigabytes of RAM to the virtual machine.
 -smp 5
 ```
 - `cpu max`: Uses the highest available CPU feature set
-- `smp`: Sets the number of CPU cores.  Less cores seems to affect login times and usability.
+- `smp`: Sets the number of CPU cores.  Less cores than 5 seems to affect login times and usability. YMMV.
 
 ## Network Configuration
 ```bash
