@@ -23,5 +23,6 @@ The Windows image referenced in the `qemu-img` command should be implemented as 
 ## Important Considerations
 
 While users could technically create persistent overlay files across multiple jobs, this practice is not recommended. When the base image is updated, any existing overlay files will become corrupted if used with the new base image. The symbolic link implementation cannot prevent this issue, as each new job automatically references the latest base image version.
+
 ---
 *Last updated: [current_date]*
