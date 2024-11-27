@@ -72,9 +72,9 @@ Allocates 8 gigabytes of RAM to the virtual machine.
 ## CPU Configuration
 ```bash
 -cpu max
--smp 6
+-smp 5
 - `cpu max`: Uses the highest available CPU feature set
-- `smp`: Sets the number of CPU cores
+- `smp`: Sets the number of CPU cores.  Less cores seems to affect login times and usability.
 
 ## Network Configuration
 ```bash
@@ -96,20 +96,12 @@ Qemu runs a DHCP server, and the guest OS picks up the first address at 169.254.
 ```
 Sets boot order to boot from the first hard drive (`c`).
 
-## Display Configuration
-```bash
--vga none
--device virtio-gpu-pci
-```
-- Disables legacy VGA
-- Uses VirtIO GPU for better performance
-
 ## VNC Server Configuration
 ```bash
 -vnc unix:${ROOT_DIR}/vnc.socket,lossy=on,non-adaptive=on
 ```
 Configures VNC remote access:
-- Uses Unix socket for VNC connection
+- Uses Unix socket for VNC connection.  Use file permissions to make the Unix socket more secure than opening up VNC on a TCP port.
 - `lossy=on`: Enables lossy compression for better performance
 - `non-adaptive=on`: Disables adaptive encoding
 
@@ -125,11 +117,7 @@ Synchronizes guest clock with host's local time.
 ```
 - Enables USB support
 - Adds USB tablet device for improved cursor handling
-
-## See Also
-- [QEMU Documentation](https://www.qemu.org/docs/master/)
-- [VirtIO Documentation](https://www.linux-kvm.org/page/Virtio)
-- [OVMF Documentation](https://github.com/tianocore/edk2/tree/master/OvmfPkg)
+- This is for VNC console use
 
 ---
 *Last updated: [current_date]*
