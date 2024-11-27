@@ -89,7 +89,7 @@ Configures the virtual hard drive:
 ```bash
 -m 8G
 ```
-Allocates 8 gigabytes of RAM to the virtual machine.
+Allocates 8 gigabytes of RAM to the virtual machine.  Note that you will most likely need to allocate more memory to the job than to the VM to allow for guacd, smbd, etc.
 
 ## CPU Configuration
 ```bash
@@ -97,7 +97,7 @@ Allocates 8 gigabytes of RAM to the virtual machine.
 -smp 5
 ```
 - `cpu max`: Uses the highest available CPU feature set
-- `smp`: Sets the number of CPU cores.  Less cores than 5 seems to affect login times and usability. YMMV.
+- `smp`: Sets the number of CPU cores.  Less cores than 5 seems to affect login times and usability. YMMV.  Note that you will need to allocate more cores to the job than you do for the VM for guacd, smbd, etc.
 
 ## Network Configuration
 ```bash
