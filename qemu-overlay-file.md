@@ -2,7 +2,7 @@
 
 ## Overview
 
-7lbd simplifies Windows management by utilizing a single base image with temporary, user-specific overlays. This approach ensures that all Windows machines start from an identical state, while individual user changes are stored in separate overlay files within the `/tmp` directory.
+7lbd simplifies Windows management by utilizing a single base image with temporary, user-specific overlays. This approach ensures that all Windows machines start from an identical state, while individual user changes are stored in separate overlay files within the `/tmp` directory.  
 
 ## Creating Overlay Files
 
@@ -22,7 +22,9 @@ The Windows image referenced in the `qemu-img` command should be implemented as 
 
 ## Important Considerations
 
-While users could technically create persistent overlay files across multiple jobs, this practice is not recommended. When the base image is updated, any existing overlay files will become corrupted if used with the new base image. The symbolic link implementation cannot prevent this issue, as each new job automatically references the latest base image version.
+While users could technically create persistent overlay files across multiple jobs, this practice is not recommended. When the base image is updated, any existing overlay files will become corrupted if used with the new base image. The symbolic link implementation cannot prevent this issue, as each new job automatically references the latest base image version.  
+
+Also note that the use of a temporary overlay file means there are no repercussions to terminating a job running a VM as long as all work has been saved to a network drive.  There will be no corruption of the OS image when skipping a graceful shutdown and simply killing the qemu-kvm process.  
 
 ---
 *Last updated: [current_date]*
