@@ -132,6 +132,7 @@ See the [[security page|Security]] for a full discussion.
 - **Apache Guacamole (Guacamole-lite)**
 
   - Facilitates RDP over HTTP(s) without client software.
+  - Does not use a full Guacamole implementation, but instead uses a custom abbreviated version based on guacamole-lite.
 
 - **Node.js**
 
