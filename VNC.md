@@ -1,8 +1,22 @@
-For some reason the performance of Windows through VNC is very poor.  There is significant mouse lag.  That is why Guacamole is the preferred browser connection method.  We have included a VNC console over websockify for convenience in troubleshooting issues with booting Windows images on cluster nodes.  
+# VNC Access
 
-To turn VNC access on and off, use the following code in submit.yml.erb
+VNC provides alternate remote desktop access to Windows instances through 7lbd but has notable performance limitations:
 
-    - "--iso-netns-options"
-    - "guacamole=1,vnc=1"
+- Significant mouse lag and poor overall performance
+- Guacamole is the recommended browser connection method
+- VNC console (via websockify) is provided only for troubleshooting VM boot issues
 
-Set vnc to 1 to enable vnc, and set it to 0 to disable VNC.  If disabled, it will disable websockify from running, and remove the button from the job card as well.
+## Configuration
+
+Enable/disable VNC access in `submit.yml.erb`:
+
+```yaml
+- "--iso-netns-options"
+- "guacamole=1,vnc=1"
+```
+
+Setting `vnc=1` enables VNC access, while `vnc=0`:
+- Disables websockify service
+- Removes VNC button from job card interface
+
+Setting the --iso-netns-options flag in Slurm causes the Spank plugin to set the xxx environment variable in the Open OnDemand job that is used to decide if guacamole or vnc should be run.
