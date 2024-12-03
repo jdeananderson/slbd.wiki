@@ -123,8 +123,8 @@ Sets boot order to boot from the first hard drive (`c`).
 
 ## Graphics for VNC
 ```bash
--vga none \
--device virtio-gpu-pci \
+-vga none 
+-device virtio-gpu-pci 
 ```
 These lines are not necessary if the size and color depth of the VNC interface is not important.
 
