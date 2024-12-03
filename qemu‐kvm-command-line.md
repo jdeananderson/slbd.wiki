@@ -18,6 +18,8 @@ This document breaks down each component of the QEMU command used to launch Wind
     -device virtio-net-pci,netdev=net0 \
     -netdev user,id=net0,net=169.254.100.0/24,dhcpstart=169.254.100.15,host=169.254.100.2,hostfwd=tcp::3389-:3389 \
     -boot c \
+    -vga none \
+    -device virtio-gpu-pci \
     -vnc unix:${JOB_TMP_DIR}/vnc.socket,lossy=on,non-adaptive=on \
     -rtc base=localtime \
     -usb -device usb-tablet
@@ -118,6 +120,13 @@ Qemu runs a DHCP server, and the guest OS picks up the first address at 169.254.
 -boot c
 ```
 Sets boot order to boot from the first hard drive (`c`).
+
+## Graphics for VNC
+```bash
+-vga none \
+-device virtio-gpu-pci \
+```
+These lines are not necessary if the size and color depth of the VNC interface is not important.
 
 ## VNC Server Configuration
 ```bash
