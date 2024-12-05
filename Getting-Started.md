@@ -16,8 +16,8 @@ It is highly recommended that you use the following steps to create a working 7l
 - Get the read-only Windows VM running on your cluster node from a [[qemu-kvm command line|qemu‐kvm-command-line]].
 - Connect to the Windows VM via RDP to verify RDP functionality.  Use Remmina or similar.
 ### Get guacamole working
-- Download guacd docker container.  Convert as needed and get running on cluster node.
-- [[Build the 7lbd client and server|build-the-7lbd-client-and-server]].
+- Download 7lbd and run the...
+
 - Run insecure_test_server.sh on cluster node.  Test guacamole functionality by connecting directly to the insecure server started on the compute node.
 - Test remote access by accessing insecure_test_server.js through the Open OnDemand reverse proxy.
 
