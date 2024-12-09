@@ -1,4 +1,3 @@
-## Quick Start Guide
 It is highly recommended that you use the following steps to create a working 7lbd system. There are many pieces to this system, and it is best to work on it one layer at a time.  These instructions are to build a quick, insecure, proof of concept implementation of 7lbd that will get a Windows VM running on a cluster node, and connecting to it in a webpage through Apache Guacamole. 
 
 The following apply to this proof of concept build:
