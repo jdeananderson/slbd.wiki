@@ -2,7 +2,7 @@
 
 ## Overview
 
-7lbd simplifies Windows management by utilizing a single base image with temporary, user-specific overlays. This approach ensures that all Windows machines start from an identical state, while individual user changes are stored in separate overlay files within the `/tmp` directory.  
+7lbd simplifies Windows management by utilizing a single base image with temporary, user-specific overlays. This approach ensures that all producton Windows VMs start from an identical state, while individual user changes are stored in separate overlay files within the `/tmp` directory.  
 
 ## Creating Overlay Files
 
