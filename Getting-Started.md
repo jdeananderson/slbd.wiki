@@ -8,7 +8,7 @@ The following apply to this initial proof of concept build:
 - Samba will not be available
 
 ## Prerequisites
-These prerequisites are only for the "getting started" portion of the install that does not include integration with Open OnDemand or the security of a network namespace.  
+These prerequisites are only for the "getting started" portion of the install that does not include integration with Slurm, Samba, Open OnDemand, or the security of a network namespace.  
 
 ### On cluster node(s)
 - Virtualization must be enabled
