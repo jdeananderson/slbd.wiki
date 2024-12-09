@@ -19,7 +19,7 @@ These prerequisites are only for the "getting started" portion of the install th
 ### On OnDemand server(s)
 - Reverse proxy enabled to test connections to guacamole server running on cluster node
 
-## Interactive test server
+## Step 1:
 
 ### Get windows running
 - [[Create a Windows VM|Create-a-Windows-Image]] with the minimum requirements
