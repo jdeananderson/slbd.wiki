@@ -1,6 +1,6 @@
-It is highly recommended that you use the following steps to create a working 7lbd system. There are many pieces to this system, and it is best to work on it one layer at a time.  These instructions are to build a quick, insecure, proof of concept implementation of 7lbd that will get a Windows VM running on a cluster node, and connecting to it in a webpage through Apache Guacamole. 
+It is highly recommended to use the following guide to get 7lbd up and running. There are many pieces to this system, and it is best to work on it one layer at a time.  This getting started guide provides instructions to build a quick, insecure, proof of concept implementation of 7lbd that will get a Windows VM running on a cluster node, and connecting to it in a webpage through Apache Guacamole.  Security and additional functionality will be added throughout the process.
 
-The following apply to this proof of concept build:
+The following apply to this initial proof of concept build:
 - There will be no network namespace
 - The Windows VM will be on your local network
 - The Windows VM will use whatever accounts and passwords created when building the VM
@@ -18,8 +18,6 @@ These prerequisites are only for the "getting started" portion of the install th
 
 ### On OnDemand server(s)
 - Reverse proxy enabled to test connections to guacamole server running on cluster node
-
-
 
 ### Get windows running
 - [[Create a Windows VM|Create-a-Windows-Image]] with the minimum requirements
