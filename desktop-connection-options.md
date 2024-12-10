@@ -10,4 +10,4 @@ The Apache Guacamole option allows users to connect to a Windows desktop in a we
 The VNC option connects to the qemu-kvm console of the VM.  This is a great way for systems administrators to troubleshoot boot issues with a VM.  This option uses the same websockify and reverse proxy as other Open OnDemand applications such as MatLab.
 
 ## (Yet to be named)
-(Yet to be named) connects Remmina directly to the VM via RDP via a custom proxy.  This option requires a new proxy server component to be installed
+(Yet to be named) connects Remmina directly to the VM via RDP via a custom proxy.  This option requires installing a custom proxy server on the Open OnDemand servers. See xxxx for more information about this proxy server.
