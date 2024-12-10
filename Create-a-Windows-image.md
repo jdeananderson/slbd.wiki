@@ -13,7 +13,7 @@ Boot the VM from the installation disk
 * Select languages, and install.
 
 Select the version of Windows you want to run.
-* You will need Professional if you want more than 64 cores.  
+* You will need Professional or Enterprise if you want more than 64 cores.  
 * N versions do not have some of the media players and other media-related software.
 * Enterprise has options for active directory, group policy, and KMS Licensing.
 
