@@ -10,8 +10,8 @@
 
 ## Features
 - Run Windows VMs on cluster nodes and make interactive sessions available through Open OnDemand.
-- Utilize Apache Guacamole to provide RDP access over the web, through an already existing Open OnDemand reverse proxy, without client-side software.
-- The Windows VM, guacamole processes, and the integrated samba server all run in a network namespace, limiting job network traffic to job processes only.  
+- Utilizes [[3 different optional methods to deliver a desktop| desktop connection options]] to the users; noVNC, Apache Guacamole, and Remmina (or similar) through a custom proxy.
+- The Windows VM, desktop visualization processes, and the integrated samba server all run in a network namespace, limiting job network traffic to job processes only.  
 - User files on host are available through the integrated samba server, and a single hole in the network namespace is provided for an incoming guacamole connection through the Open OnDemand reverse proxy.
 
 ## Getting started
