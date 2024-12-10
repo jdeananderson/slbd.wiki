@@ -1,8 +1,8 @@
-Creating a Windows VM can be easier graphically through virt-manager.  Start virt-manager on any machine where it is installed.  It will probably be most successful on a desktop somewhere.  The Windows installer is very picky about the hardware it will allow Windows to be installed on.  It is very easy however, to create a Windows VM somewhere and just copy the qcow2 file over and run it from there. 
+Creating a Windows VM is much easier through virt-manager compared to doing it manually.  Start virt-manager on any machine where it is installed.  It will probably be most successful on a desktop somewhere.  The Windows 11 installer is very picky about environment it will allow Windows to be installed on. It looks at the processors, secure boot, and a long list of other requirements that are difficult to satisfy on a Linux server host. It is very easy however, to create a Windows VM somewhere else and just copy the qcow2 file over and run it from there. It only checks for the picky environment upon install, not at boot.  
 
 You will need:
 Windows 11 ISO
-A machine with virt-manager installed
+A desktop machine with virt-manager installed
 
 Inside virt-manager, the following are adequate for a minimum install:
 * Memory: 8192
