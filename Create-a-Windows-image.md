@@ -15,7 +15,7 @@ Boot the VM from the installation disk
 Select the version of Windows you want to run.
 * You will need Professional if you want more than 64 cores.  
 * N versions do not have some of the media players and other media-related software.
-* Enterprise has options for active directory, and group policy.
+* Enterprise has options for active directory, group policy, and KMS Licensing.
 
 Continue through the install process:
 * Custom Install Windows only
