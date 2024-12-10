@@ -1,4 +1,4 @@
-Creating a Windows VM can be easier graphically through virt-manager.  Start virt-manager on any machine where it is installed.  This could be on a desktop, or other server.  It just needs to be somewhere where you have all the tools installed and can create a VM.
+Creating a Windows VM can be easier graphically through virt-manager.  Start virt-manager on any machine where it is installed.  It will probably be most successful on a desktop somewhere.  The Windows installer is very picky about the hardware it will allow Windows to be installed on.  It is very easy however, to create a Windows VM somewhere and just copy the qcow2 file over and run it from there. 
 
 You will need:
 Windows 11 ISO
