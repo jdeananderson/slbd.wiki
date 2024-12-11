@@ -2,15 +2,19 @@
 
 ## Available Connection Methods
 
-### 1. Apache Guacamole (Browser-Based RDP)
-**Description:**  
-Apache Guacamole provides a browser-based RDP (Remote Desktop Protocol) connection to Windows-based VMs. Users simply open their browser, click on the Open OnDemand card, and view the Windows desktop—no additional software is required on their local machine.
+Below is the updated Guacamole-based RDP section, incorporating the edits and clarifications:
 
-**Key Points:**
-- **User Setup:** No additional user-side software installation.
-- **Server Setup:** Requires building some server-side code and installing the Open OnDemand Guacamole application.
-- **Integration:** Uses the standard Open OnDemand reverse proxy with no additional configuration changes, similar to other web-based Open OnDemand apps (e.g., JupyterLab, VSCode).
-- **Ideal Use Case:** General desktop access to Windows VMs with a zero-installation solution.
+---
+
+### 1. Guacamole-Based Web RDP (Browser-Based RDP)
+**Description:**  
+This solution provides a browser-based RDP (Remote Desktop Protocol) connection to Windows-based VMs. Users simply open their browser, click on the Open OnDemand job card, and view the Windows desktop—no additional software is required on their local machine. While it leverages Apache Guacamole’s underlying code, this is not a full Guacamole installation. Instead, a custom, streamlined server-side application is built and installed for this specific environment.
+
+**Key Points:**  
+- **User Setup:** No additional user-side software installation required.  
+- **Server Setup:** Requires building some server-side code and installing the Open OnDemand 7lbd application.  
+- **Integration:** Uses the standard Open OnDemand reverse proxy with no additional configuration changes, similar to other web-based Open OnDemand apps (e.g., JupyterLab, VSCode).  
+- **Ideal Use Case:** General desktop access to Windows VMs with a zero-installation solution, without the overhead of a full Apache Guacamole deployment.
 
 ### 2. VNC Through noVNC (Web-Based Console Access)
 **Description:**  
