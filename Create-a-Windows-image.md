@@ -25,7 +25,7 @@ Continue through the install process:
 * Select keyboard layout
 * Name your machine
 
-We do not want to set up Microsoft accounts.  We want local accounts. Your VM most likely does not have internet access, it will now go to a screen that will finally say that it couldn't find internet access.  Retry?
+Since we will be using randomly generated job-specific credentials, we do not want to set up Microsoft accounts.  We want local accounts. Your VM most likely does not have internet access, it will now go to a screen that will finally say that it couldn't find internet access.  Retry?
 * Do NOT press retry.  There most likely is no network.
 * Press Shift+F10.  This will bring up a command prompt.
 * In the command prompt type oobe\bypassnro.  This will send you back to selecting your country of region.  Go through those prompts again, except this time it will not require Internet.
