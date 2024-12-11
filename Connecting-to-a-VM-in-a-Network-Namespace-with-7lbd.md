@@ -1,5 +1,3 @@
-# Connecting to a VM in a Network Namespace with 7lbd
-
 7lbd provides three methods to connect to a virtual machine (VM) running inside a network namespace. Each method offers different advantages in terms of user convenience, compatibility, and security. You can enable any combination of these methods when submitting a job through Open OnDemand.
 
 ## Available Connection Methods
