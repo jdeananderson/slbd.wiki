@@ -15,8 +15,8 @@
 - User files on host are available through the integrated samba server, and a single hole in the network namespace is provided for an incoming guacamole connection through the Open OnDemand reverse proxy.
 
 ## Getting started
-The [[getting started guide|Getting Started]] walks a systems administrator though the first few step of the installation process to allow a preview into the technology without committing to a full installation.  It allows a simplified technology preview to see if the performance and features of the system match expectations before spending the time to complete the necessary security and Open OnDemand integration tasks.
-
+The [[getting started guide|Getting Started]] walks a systems administrator though the first few steps of the installation process to allow a preview into the technology without committing to a full installation.  It allows a simplified technology preview to see if the performance and features of the system match expectations before spending the time to complete the necessary security and Open OnDemand integration tasks.
+It builds and compiles the code and allows it to be run interactively outside of an Open OnDemand Slurm job.
 
 
 ## License Information
