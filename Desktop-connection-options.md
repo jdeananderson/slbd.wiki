@@ -1,22 +1,54 @@
-7lbd offers 3 ways to connect to a VM running in a network namespace
-- VNC through noVNC
-- Apache Guacamole
-- Remmina (or equivalent) through a custom proxy server
+# Connecting to a VM in a Network Namespace with 7lbd
 
-## Apache Guacamole
-The Apache Guacamole option allows users to connect to a Windows desktop from a web browser. This option is highly convenient and requires no additional software installation by the user.  This option requires building some code on the server side, and installing the Open OnDemand application, but does not involve any software installation or configuration for users. It requires no configuration changes to Open OnDemand and uses the standard reverse proxy already used by all other web-based applications like JupyterLab or VSCode.
+7lbd provides three methods to connect to a virtual machine (VM) running inside a network namespace. Each method offers different advantages in terms of user convenience, compatibility, and security. You can enable any combination of these methods when submitting a job through Open OnDemand.
 
-## VNC through noVNC
-The VNC option connects to the qemu-kvm console of the VM.  This is a great way for systems administrators to troubleshoot boot issues with a VM.  This option uses the same websockify and reverse proxy as other Open OnDemand applications such as MatLab.  This option also requires no configuration changes or modifications of Open OnDemand, just the installation of the 7lbd Open OnDemand app.
+## Available Connection Methods
 
-## (Yet to be named)
-(Yet to be named) connects Remmina directly to the VM via RDP via a custom proxy.  This option requires installing a custom proxy server on the Open OnDemand servers.  This option does not alter any Open OnDemand code, but offers a new proxy option that sits outside of the Open OnDemand code offering new functionality.  This new proxy will not only allow RDP connections from Remmina, but can also be used with existing applications to tighten security significantly compared to the existing reverse proxy shipped with Open OnDemand.  See xxxx for more information about this proxy server.
+### 1. Apache Guacamole (Browser-Based RDP)
+**Description:**  
+Apache Guacamole provides a browser-based RDP (Remote Desktop Protocol) connection to Windows-based VMs. Users simply open their browser, log in, and view the Windows desktop—no additional software is required on their local machine.
 
-## Selecting job connection options
-Which connectors run in a job is chosen in the submit.yml.erb when an Open OnDemand job is submitted.
+**Key Points:**
+- **User Setup:** No additional user-side software installation.
+- **Server Setup:** Requires building some server-side code and installing the Open OnDemand Guacamole application.
+- **Integration:** Uses the standard Open OnDemand reverse proxy with no additional configuration changes.
+- **Ideal Use Case:** General desktop access to Windows VMs with a zero-installation solution.
 
+### 2. VNC Through noVNC (Web-Based Console Access)
+**Description:**  
+VNC through noVNC provides direct access to the VM’s console, just like sitting at the VM’s own monitor. This method is particularly useful for system administrators who need to troubleshoot boot issues or interact with the VM at a low level.
+
+**Key Points:**
+- **User Setup:** No additional user-side software; accessed through a web browser.
+- **Server Setup:** Requires installing the 7lbd Open OnDemand app. No modifications to Open OnDemand configuration.
+- **Integration:** Uses the existing websockify and reverse proxy infrastructure, similar to other Open OnDemand apps (e.g., MatLab, JupyterLab, VSCode).
+- **Ideal Use Case:** Troubleshooting and low-level maintenance of VMs.
+
+### 3. (Yet to be Named) Custom RDP Proxy (Remmina or Equivalent)
+**Description:**  
+This method introduces a custom proxy server that allows Remmina (or similar RDP clients) to connect directly to the VM. It provides greater flexibility and enhanced security options beyond the standard Open OnDemand reverse proxy.
+
+**Key Points:**
+- **User Setup:** Requires an RDP client like Remmina.
+- **Server Setup:** Install and configure a custom proxy server on the Open OnDemand servers (outside standard Open OnDemand code).
+- **Integration:** Does not alter Open OnDemand code and can tighten security for both this new RDP connection and other applications.
+- **Ideal Use Case:** Enhanced security and flexible RDP access.
+- **More Information:** See [xxxx] for details on the custom proxy server.
+
+## Selecting Job Connection Options
+
+When submitting a job through Open OnDemand, you can enable or disable each connection method in the `submit.yml.erb` file.
+
+**Example Configuration in `submit.yml.erb`:**
 ```bash
 "--iso-netns-options"
     - "guacamole=1,vnc=0,xxxx=1"
 ```
-Each connector is enabled or disabled for the job by selecting a 1 or 0 for that option in the submit.yml.erb.  These options can be set by systems administrators as shown here by changing the code, or can be set as form variables so they can be user select-able from the form.yml.  If a connection option is set to 1, that connector will be run as part of the job, a connector button will appear on the job card, and the job will wait for those services to start before OnDemand will consider the job to be "Running" instead of "Starting".
+
+**How it Works:**
+- Each connector (guacamole, vnc, xxxx) is either enabled (1) or disabled (0).
+- Enabled connectors appear as buttons on the job card and the job waits for these services to start before being considered "Running" instead of "Starting."
+
+**Ways to Set These Options:**
+- **Administrator-Defined:** Hardcode the options in `submit.yml.erb`.
+- **User-Selectable:** Expose the options as form variables in `form.yml` so that users can choose their preferred connection method at job submission time.
