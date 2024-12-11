@@ -6,12 +6,12 @@
 
 ### 1. Apache Guacamole (Browser-Based RDP)
 **Description:**  
-Apache Guacamole provides a browser-based RDP (Remote Desktop Protocol) connection to Windows-based VMs. Users simply open their browser, log in, and view the Windows desktop—no additional software is required on their local machine.
+Apache Guacamole provides a browser-based RDP (Remote Desktop Protocol) connection to Windows-based VMs. Users simply open their browser, click on the Open OnDemand card, and view the Windows desktop—no additional software is required on their local machine.
 
 **Key Points:**
 - **User Setup:** No additional user-side software installation.
 - **Server Setup:** Requires building some server-side code and installing the Open OnDemand Guacamole application.
-- **Integration:** Uses the standard Open OnDemand reverse proxy with no additional configuration changes.
+- **Integration:** Uses the standard Open OnDemand reverse proxy with no additional configuration changes, similar to other web-based Open OnDemand apps (e.g., JupyterLab, VSCode).
 - **Ideal Use Case:** General desktop access to Windows VMs with a zero-installation solution.
 
 ### 2. VNC Through noVNC (Web-Based Console Access)
@@ -21,7 +21,7 @@ VNC through noVNC provides direct access to the VM’s console, just like sittin
 **Key Points:**
 - **User Setup:** No additional user-side software; accessed through a web browser.
 - **Server Setup:** Requires installing the 7lbd Open OnDemand app. No modifications to Open OnDemand configuration.
-- **Integration:** Uses the existing websockify and reverse proxy infrastructure, similar to other Open OnDemand apps (e.g., MatLab, JupyterLab, VSCode).
+- **Integration:** Uses the existing websockify and reverse proxy infrastructure, similar to other noVNC-based Open OnDemand apps (e.g., MatLab).
 - **Ideal Use Case:** Troubleshooting and low-level maintenance of VMs.
 
 ### 3. (Yet to be Named) Custom RDP Proxy (Remmina or Equivalent)
