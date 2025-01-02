@@ -26,7 +26,7 @@ VNC through noVNC provides direct access to the VM’s console, just like sittin
 - **Integration:** Uses the existing websockify and reverse proxy infrastructure, similar to other noVNC-based Open OnDemand apps (e.g., MatLab).
 - **Ideal Use Case:** Troubleshooting and low-level maintenance of VMs.
 
-### 3. (Yet to be Named) Custom RDP Proxy (Remmina or Equivalent)
+### 3. BYU OOD Proxy (Remmina or Equivalent)
 **Description:**  
 This method introduces a custom proxy server that allows Remmina (or similar RDP clients) to connect directly to the VM. It provides greater flexibility and enhanced security options beyond the standard Open OnDemand reverse proxy.
 
