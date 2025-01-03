@@ -2,7 +2,7 @@
 
 ## Available Connection Methods
 ---
-There are over a dozen possible connection methods, but only 3 have been implemented for use at BYU.  Others have been tested to work, but have not been refined or tested extensively.  
+There are over a dozen possible connection methods, but only 3 have been implemented for use at BYU.  Others have been tested to work, but have not been refined or tested extensively.  The following 3 connectors are used in production.
 
 ### 1. Guacamole-Based Web RDP (Browser-Based RDP)
 **Description:**  
