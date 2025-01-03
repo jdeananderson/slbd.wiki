@@ -1,8 +1,8 @@
 7lbd provides three methods to connect to a virtual machine (VM) running inside a network namespace. Each method offers different advantages in terms of user convenience, compatibility, and security. You can enable any combination of these methods when submitting a job through Open OnDemand.
 
 ## Available Connection Methods
-There are over a dozen possible connection methods, but only 3 have been implemented for use at BYU.  Others have been tested to work, but have not been refined or tested extensively.  
 ---
+There are over a dozen possible connection methods, but only 3 have been implemented for use at BYU.  Others have been tested to work, but have not been refined or tested extensively.  
 
 ### 1. Guacamole-Based Web RDP (Browser-Based RDP)
 **Description:**  
