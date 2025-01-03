@@ -2,8 +2,6 @@
 
 ## Available Connection Methods
 
-Below is the updated Guacamole-based RDP section, incorporating the edits and clarifications:
-
 ---
 
 ### 1. Guacamole-Based Web RDP (Browser-Based RDP)
