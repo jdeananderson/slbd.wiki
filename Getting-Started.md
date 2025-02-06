@@ -1,4 +1,4 @@
-It is highly recommended to use the following guide to get 7lbd up and running. There are many pieces to this system, and it is best to work on it one layer at a time.  This getting started guide provides instructions to build a quick, insecure, proof of concept implementation of 7lbd that will get a Windows VM running on a cluster node, and connect to it in a webpage through Apache Guacamole.  Security and additional functionality will be added throughout the process.
+It is highly recommended to use this guide to get 7lbd up and running. There are many pieces to this system, and it is best to work on it one layer at a time.  This guide provides instructions to build a quick, insecure, proof of concept implementation of 7lbd that will get a Windows VM running on a cluster node, and connect to it in a webpage through Apache Guacamole.  Security and additional functionality will be added throughout the process.
 
 The following apply to this initial proof of concept build:
 - There will be no network namespace
@@ -8,7 +8,7 @@ The following apply to this initial proof of concept build:
 - Samba will not be available
 
 ## Prerequisites
-These prerequisites are only for the "getting started" portion of the install that does not include integration with Slurm, Samba, Open OnDemand, or the security of a network namespace.  
+These prerequisites are only for the "getting started" portion of the install which does not include integration with Slurm, Samba, Open OnDemand, the [[custom proxy| OOD Proxy] or the security of a network namespace.  
 
 ### On cluster node(s)
 - Virtualization must be enabled
