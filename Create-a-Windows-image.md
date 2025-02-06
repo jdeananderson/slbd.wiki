@@ -1,8 +1,8 @@
 Creating a Windows VM is much easier through virt-manager on a desktop machine compared to using qemu-kvm on a cluster node. The Windows 11 installer is very picky about environment it will allow Windows to be installed on. It looks at the processors, secure boot, and a long list of other requirements that are difficult to satisfy on a Linux server host. It is very easy however, to create a Windows VM somewhere else and just copy the qcow2 file over and run it from there. Windows only checks for the picky environment upon install, not at boot.  
 
 You will need:
-Windows 11 ISO
-A desktop machine with virt-manager installed
+* Windows 11 ISO
+* A desktop machine with virt-manager installed
 
 Inside virt-manager, the following are adequate for a minimum install:
 * Memory: 8192
