@@ -10,7 +10,7 @@
 
 ## Features
 - Run Windows VMs on cluster nodes and make interactive sessions available through Open OnDemand.
-- Utilizes [[3 different optional methods to deliver a desktop| Connecting to a VM in a Network Namespace with 7lbd]] to the users; web-based RDP for speed and convenience, web-based VNC console access for systems administrators and power users, and Remmina (or similar) through a custom proxy for maximum performance and utility.
+- Utilizes [[3 different optional methods to deliver a desktop| Connecting to a VM in a Network Namespace with 7lbd]]; web-based RDP for speed and convenience, web-based VNC console access intended for systems administrators, and direct RDP access through various standard clients through a [[custom proxy| OOD Proxy]] for maximum performance and utility.
 - The Windows VM, desktop visualization processes, and the integrated samba server all run in a network namespace, limiting job network traffic to job processes only.  
 - User files on host are available through the integrated samba server, and a single hole in the network namespace is provided for an incoming guacamole connection through the Open OnDemand reverse proxy.
 
