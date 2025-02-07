@@ -1,0 +1,4 @@
+The Microsoft Windows TLS Proxy Launcher is used to connect to a Windows VM running on a cluster node directly from a Windows mstsc client running on a user's computer.  If configured, the Open OnDemand job will configure the proxy to allow connections to the VM through the custom proxy, and will also allow the connection into the network namespace.  The Windows TLS Proxy Launcher downloads a config file from the Open OnDemand interface and uses the certificates and configuration information in that file to establish a connection through the proxy to the Windows VM running on the compute node.  The user will have to install stunnel and the launcher on their Windows computer, but will then have native RDP access through MSTSC.
+
+Installing the launcher
+To install the launcher
