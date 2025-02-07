@@ -8,7 +8,7 @@ In order to make direct connections to a Windows VM running in an Open OnDemand 
 * submit.yml.erb must contain adequate iso-netns-listeners and --oodproxy-register=1
 * tls_proxy_enabled=1 in before.sh.erb
 
-## Client Side Prerequisites 
+## Client Side
 
 ### Installing the launcher
 To install the launcher, first [[download and install stunnel for Windows| https://www.stunnel.org/downloads.html]].  Then download the Windows launcher and install it.
