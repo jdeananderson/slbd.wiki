@@ -26,7 +26,7 @@ These prerequisites are only for the "getting started" portion of the install wh
 - Test remote access by accessing insecure_test_server.js through the Open OnDemand reverse proxy.
 
 ## Step 2:   Get windows running
-- [[Create a Windows VM|Create-a-Windows-Image]] with the minimum requirements
+- [[Create a Windows VM|Create-a-Windows-VM-Image]] with the minimum requirements
 - Make a read-only copy of the Windows VM available to your cluster node(s) to use with a [[qemu overlay file|qemu-overlay-file]]
 - Get the read-only Windows VM running on your cluster node from a [[qemu-kvm command line|qemu‐kvm-command-line]].
 - Connect to the Windows VM via RDP to verify RDP functionality.  Use Remmina or similar.
