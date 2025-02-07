@@ -10,7 +10,7 @@ In order to make direct connections to a Windows VM running in an Open OnDemand 
 
 ## Client Side
 
-### Installing the launcher
+### Installing the Windows TLS Proxy launcher
 To install the launcher, first [[download and install stunnel for Windows| https://www.stunnel.org/downloads.html]].  Then download the Windows launcher and install it.
 
 ### Using the launcher
