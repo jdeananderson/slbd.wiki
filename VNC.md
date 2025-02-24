@@ -13,6 +13,6 @@ export ws_console_enabled=1
 ```
 
 Setting `ws_console_enabled=1` enables VNC access, while `vnc=0`:
-- Disables websockify service
+- Disables websockify service from running as part of the Open OnDemand job
 - Removes VNC button from job card interface
 
