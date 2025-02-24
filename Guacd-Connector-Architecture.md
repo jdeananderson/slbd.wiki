@@ -35,12 +35,13 @@ There are several ways to connect to a VM launched through Open Ondemand in 7lbd
        - Provides file access to the user's files.
        - Shares mounted directories with the Windows VM.
      - **Apache Guacamole Components**
-       - **guacd (Apptainer Container)**
+         - **guacd_connector.js (Node.js Server)**
+         - Handles WebSocket connections from the user's browser.
+         - Communicates with `guacd`.       
+         - **guacd (Apptainer Container)**
          - Translates Guacamole protocol to RDP.
          - Connects to the Windows VM over RDP.
-       - **guacd_connector.js (Node.js Server)**
-         - Handles WebSocket connections from the user's browser.
-         - Communicates with `guacd`.
+       
      - **ISO NETNS Spank Plugin for Slurm**
        - Temporarily runs certain administrative job components provided by systems administrators with elevated privileges.
        - Opens a random port for communication outside the namespace.
