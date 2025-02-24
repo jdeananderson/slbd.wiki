@@ -70,7 +70,7 @@ There are several ways to connect to a VM launched through Open Ondemand in 7lbd
 
 ### 4. Remote Desktop Interaction
 
-- `7lbd_server.js` communicates with `guacd`.
+- `guacd_connector.js` communicates with `guacd`.
 - `guacd` connects to the Windows VM over RDP.
 - The user's browser displays the Windows desktop.
 - User interactions are transmitted back and forth securely.
