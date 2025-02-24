@@ -1,7 +1,7 @@
 
 ## Overview
 ---
-There are several ways to connect to a VM launched through Open Ondemand in 7lbd; guacd through a web browser, noVNC through a web browser, or with an RDP or VNC client through a [[custom proxy| OOD Proxy]].  This article explains the guacd architecture of 7lbd.  Guacamole supports RDP, VNC and SSH, but BYU ORC is only using RDP.
+There are several ways to connect to a VM launched through Open Ondemand in 7lbd; guacd through a web browser, noVNC through a web browser, or with an RDP client through a [[custom proxy| OOD Proxy]].  This article explains the guacd architecture of 7lbd.  Guacamole supports RDP, VNC and SSH, but BYU ORC is only using RDP.
 
 ## System Architecture
 <img align="right" src="https://github.com/user-attachments/assets/c80958e3-4266-4b68-b7e3-a0707fe18437" width="250">
