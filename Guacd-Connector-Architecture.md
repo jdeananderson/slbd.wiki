@@ -119,10 +119,10 @@ See the [[security page|Security]] for a full discussion.
   - Provides web-based access to HPC resources.
   - Manages authentication and job submissions.
 
-- **Slurm with Spank Plugin**
+- **Slurm with ISO NETNS Spank Plugin**
 
   - Schedules jobs and manages compute resources.
-  - Spank plugin allows for elevated privileges when necessary.
+  - ISO NETNS Spank plugin sets up network namespace for the Windows VM, the guacd container, and smbd to communicated securely.  This is required for the users to access files using this model.
 
 - **QEMU**
 
