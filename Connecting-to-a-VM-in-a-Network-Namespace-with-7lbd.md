@@ -28,7 +28,7 @@ VNC through noVNC provides direct access to the VM’s console, just like sittin
 
 ### 3. BYU OOD Proxy (Remmina or Equivalent)
 **Description:**  
-This method introduces a custom proxy server that allows Remmina (or similar RDP clients) to connect directly to the VM. It provides greater flexibility and enhanced security options beyond the standard Open OnDemand reverse proxy.
+This method introduces a custom proxy server that allows Remmina, FreeRDP, or MSTSC to connect directly to the VM. It provides greater flexibility and enhanced security options beyond the standard Open OnDemand reverse proxy.
 
 **Key Points:**
 - **User Setup:** Requires an RDP client like Remmina.
