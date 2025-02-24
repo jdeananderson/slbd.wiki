@@ -38,7 +38,7 @@ There are several ways to connect to a VM launched through Open Ondemand in 7lbd
        - **guacd (Apptainer Container)**
          - Translates Guacamole protocol to RDP.
          - Connects to the Windows VM over RDP.
-       - **guacd_rdp.js (Node.js Server)**
+       - **guacd_connector.js (Node.js Server)**
          - Handles WebSocket connections from the user's browser.
          - Communicates with `guacd`.
      - **ISO NETNS Spank Plugin for Slurm**
