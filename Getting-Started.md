@@ -32,15 +32,16 @@ These prerequisites are only for the "getting started" portion of the install wh
 build_7lbd_apps.sh.
 ```  
 Internet is only required to download containers, NodeJS modules and other steps contained in the build_7lbd_apps.sh script.  Once this step is complete, you can run the remaining steps on any node.
-- Update config.sh with relevant information
+- Update config.sh with relevant information.  There is help and context in the config.sh file.
 
 
 ## Step 3:  Test guacamole
-- Run the guacd test program in the 7lbd_getting_started folder: 
+- Run the guacd test program in the 7lbd_getting_started folder.  This command will run the VM, the RDP Connector for Guacamole, and guacd.  It has a reasonable amount of error checking to help diagnose problems.
 ```bash
 guacd-test-suite.sh --start-all
 ```
-- Test remote access by accessing insecure_test_server.js through the Open OnDemand reverse proxy.
-
-
+- Test the Guacamole tool chain by copying the link from the output of the guacd-test-suite.sh into a browser:
+```
+URL for HTML5 Guacamole session: https://ondemand.example.edu/node/server1.example.edu/8080/?authtoken=YMgxouwxfsp001QEkY1PnyyNmYAOP3uO
+```
 
