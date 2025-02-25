@@ -26,7 +26,8 @@ These prerequisites are only for the "getting started" portion of the install wh
 - Connect to the Windows VM via RDP to verify RDP functionality.  Use Remmina, FreeRDP, etc to connect via RDP to the VM.
 
 ## Step 2:  Get guacamole working
-- Download 7lbd and run the...
+- Download 7lbd
+- On a node with Internet, compile, download, and build all of the code by running 7lbd_apps/build_7lbd_apps.sh
 
 - Run insecure_test_server.sh on cluster node.  Test guacamole functionality by connecting directly to the insecure server started on the compute node.
 - Test remote access by accessing insecure_test_server.js through the Open OnDemand reverse proxy.
