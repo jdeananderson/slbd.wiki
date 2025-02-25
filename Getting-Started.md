@@ -44,4 +44,7 @@ guacd-test-suite.sh --start-all
 ```
 URL for HTML5 Guacamole session: https://ondemand.example.edu/node/server1.example.edu/8080/?authtoken=YMgxouwxfsp001QEkY1PnyyNmYAOP3uO
 ```
-
+## Debug issues (if necessary)
+- Output from starting qemu-kvm should go to stdout where you invoked the guacd-test-suite.sh
+- Output from the guacd container should also go to stdout
+- Output from the RDP connector will go to a log file in the job tmp folder.  The location of the log will be output to the stdout terminal.
