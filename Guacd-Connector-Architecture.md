@@ -25,8 +25,8 @@ There are several ways to connect to a VM launched through Open Ondemand in 7lbd
 3. **Compute Node**
 
    - **Network Namespace (Isolation Layer)**
-     - An isolated environment where the job processes run.
-     - Ensures processes cannot reach outside the namespace.
+     - An isolated network environment where the job processes run.
+     - Ensures processes cannot communicate outside the network namespace.
    - **Processes within the Namespace**
      - **Windows VM (QEMU)**
        - Runs the Windows operating system instance.
