@@ -59,7 +59,7 @@ There are several ways to connect to a VM launched through Open Ondemand in 7lbd
 
 - **Slurm** schedules the job on a compute node.
 - The **Spank plugin** sets up the network namespace and necessary ports.
-- `7lbd_server.js` starts listening for connections.
+- `guacd_rdp.js` starts listening for connections.
 - The **Windows VM** is launched with an overlay file.
 - **SMBD server** starts to provide access to user files.
 
