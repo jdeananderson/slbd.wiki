@@ -65,7 +65,7 @@ There are several ways to connect to a VM launched through Open Ondemand in 7lbd
 
 ### 3. Establishing the Connection
 
-- The user clicks "Connect to Windows" in Open OnDemand.
+- The user clicks "Web" on the job card in Open OnDemand.
 - The browser loads client-side Guacamole JavaScript files.
 - A WebSocket connection is established through the reverse proxy to `guacd_connector.js`.
 
@@ -135,7 +135,7 @@ See the [[security page|Security]] for a full discussion.
 
 - **Node.js**
 
-  - Runs `7lbd_server.js` for WebSocket communications.
+  - Runs `guacd_connector.js` for WebSocket communications.
 
 - **Samba (SMBD)**
 
@@ -176,7 +176,7 @@ See the [[security page|Security]] for a full discussion.
 - **Code and Files Location**
 
   - **7lbd Open OnDemand application**
-  - **7lbd web code** (stored in `/apps`)
+  - **7lbd guacd web code** (stored in `/apps`)
   - **VM images** (stored in `/apps`)
 
 ---
