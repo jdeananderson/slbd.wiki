@@ -31,12 +31,12 @@ VNC through noVNC provides direct access to the VM’s console, just like sittin
 This method introduces a custom proxy server that allows Remmina, FreeRDP, or MSTSC to connect directly to the VM. It provides greater flexibility and enhanced security options beyond the standard Open OnDemand reverse proxy.
 
 **Key Points:**
-- **User Setup:** Requires an RDP client like FreeRDP, Remmina or MSTSC on Microsoft Windows.
+- **User Setup:** Requires an RDP client like FreeRDP, Remmina or MSTSC on Microsoft Windows.  Additionally requires the installation of stunnel and a browser tunnel to manage the connections.
 - **Server Setup:** Install and configure a custom proxy server on the Open OnDemand servers (outside standard Open OnDemand code).
 - **Integration:** Does not alter Open OnDemand code and can tighten security for both this new RDP connection and other applications.
 - **Ideal Use Case:** Enhanced security and flexible RDP access.
 - **Performance and Features:** Performance and features depend on the RDP client used to connect.
-- **More Information:** See [xxxx] for details on the custom proxy server.
+- **More Information:** See [xxxx] for details on the custom proxy server and client software.
 
 ## How do these connectors contact listeners in a network namespace that has no external routes?
 
