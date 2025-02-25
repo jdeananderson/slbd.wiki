@@ -22,8 +22,8 @@ These prerequisites are only for the "getting started" portion of the install wh
 ## Step 1:   Get a Windows VM running on a compute node
 - [[Create a Windows VM|Create-a-Windows-VM-Image]] with the minimum requirements
 - Make a read-only copy of the Windows VM available to your cluster node(s) to use with a [[qemu overlay file|qemu-overlay-file]]
-- Get the read-only Windows VM running on your cluster node from a [[qemu-kvm command line|qemu‐kvm-command-line]].
-- Connect to the Windows VM via RDP to verify RDP functionality.  Use Remmina or similar to connect via RDP to the VM.
+- From an interactive session (for simplicity) get the read-only Windows VM running on your cluster node from a [[qemu-kvm command line|qemu‐kvm-command-line]].
+- Connect to the Windows VM via RDP to verify RDP functionality.  Use Remmina, FreeRDP, etc to connect via RDP to the VM.
 
 ## Step 2:  Get guacamole working
 - Download 7lbd and run the...
