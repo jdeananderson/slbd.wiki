@@ -32,7 +32,7 @@ These prerequisites are only for the "getting started" portion of the install wh
 build_7lbd_apps.sh.
 ```  
 Internet is only required to download containers, NodeJS modules and other steps contained in the build_7lbd_apps.sh script.  Once this step is complete, you can run the remaining steps on any node.
--Enter the 7lbd_getting_started folder and update the config.sh with your information.
+-Update config.sh with relevant information.
 
 
 ## Step 3:  Test guacamole
