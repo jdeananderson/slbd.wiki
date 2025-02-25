@@ -25,16 +25,20 @@ These prerequisites are only for the "getting started" portion of the install wh
 - From an interactive session (for simplicity) get the read-only Windows VM running on your cluster node from a [[qemu-kvm command line|qemu‐kvm-command-line]].
 - Connect to the Windows VM via RDP to verify RDP functionality.  Use Remmina, FreeRDP, etc to connect via RDP to the VM.
 
-## Step 2:  Get guacamole working
+## Step 2:  Build and configure guacamole
 - Download 7lbd
-- On a node with Internet, compile, download, and build all of the code by running 
+- On a node with Internet, compile, download, and build all of the code by running the build script in the 7lbd_apps folder:
 ```bash
-7lbd_apps/build_7lbd_apps.sh.
+build_7lbd_apps.sh.
 ```  
-Internet is only required to download containers and NodeJS modules.  once this step is complete, you can run the remaining steps on any node.
-- Run the guacd test program at 
+Internet is only required to download containers, NodeJS modules and other steps contained in the build_7lbd_apps.sh script.  Once this step is complete, you can run the remaining steps on any node.
+-Enter the 7lbd_getting_started folder and update the config.sh with your information.
+
+
+## Step 3:  Test guacamole
+- Run the guacd test program in the 7lbd_getting_started folder: 
 ```bash
-7lbd_getting_started/guacd-test-suite.sh --start-all
+guacd-test-suite.sh --start-all
 ```
 - Test remote access by accessing insecure_test_server.js through the Open OnDemand reverse proxy.
 
