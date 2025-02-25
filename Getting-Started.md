@@ -27,9 +27,11 @@ These prerequisites are only for the "getting started" portion of the install wh
 
 ## Step 2:  Get guacamole working
 - Download 7lbd
-- On a node with Internet, compile, download, and build all of the code by running 7lbd_apps/build_7lbd_apps.sh
-
-- Run insecure_test_server.sh on cluster node.  Test guacamole functionality by connecting directly to the insecure server started on the compute node.
+- On a node with Internet, compile, download, and build all of the code by running 7lbd_apps/build_7lbd_apps.sh.  Internet is only required to download containers and NodeJS modules.  once this step is complete, you can run the remaining steps on any node.
+- Run the guacd test program at 
+```bash
+7lbd_getting_started/guacd-test-suite.sh --start-all
+```
 - Test remote access by accessing insecure_test_server.js through the Open OnDemand reverse proxy.
 
 
