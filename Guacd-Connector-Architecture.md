@@ -59,7 +59,7 @@ There are several ways to connect to a VM launched through Open Ondemand in 7lbd
 
 - **Slurm** schedules the job on a compute node.
 - The **Spank plugin** sets up the network namespace and necessary ports.
-- `guacd_rdp.js` starts listening for connections.
+- `guacd_connector.js` starts listening for connections.
 - The **Windows VM** is launched with an overlay file.
 - **SMBD server** starts to provide access to user files.
 
@@ -67,7 +67,7 @@ There are several ways to connect to a VM launched through Open Ondemand in 7lbd
 
 - The user clicks "Connect to Windows" in Open OnDemand.
 - The browser loads client-side Guacamole JavaScript files.
-- A WebSocket connection is established through the reverse proxy to `7lbd_server.js`.
+- A WebSocket connection is established through the reverse proxy to `guacd_connector.js`.
 
 ### 4. Remote Desktop Interaction
 
