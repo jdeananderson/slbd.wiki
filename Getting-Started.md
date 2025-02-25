@@ -19,16 +19,17 @@ These prerequisites are only for the "getting started" portion of the install wh
 ### On OnDemand server(s)
 - Reverse proxy enabled to test connections to guacamole server running on cluster node
 
-## Step 1:  Get guacamole working
+## Step 1:   Get a Windows VM running on a compute node
+- [[Create a Windows VM|Create-a-Windows-VM-Image]] with the minimum requirements
+- Make a read-only copy of the Windows VM available to your cluster node(s) to use with a [[qemu overlay file|qemu-overlay-file]]
+- Get the read-only Windows VM running on your cluster node from a [[qemu-kvm command line|qemu‐kvm-command-line]].
+- Connect to the Windows VM via RDP to verify RDP functionality.  Use Remmina or similar to connect via RDP to the VM.
+
+## Step 2:  Get guacamole working
 - Download 7lbd and run the...
 
 - Run insecure_test_server.sh on cluster node.  Test guacamole functionality by connecting directly to the insecure server started on the compute node.
 - Test remote access by accessing insecure_test_server.js through the Open OnDemand reverse proxy.
 
-## Step 2:   Get windows running
-- [[Create a Windows VM|Create-a-Windows-VM-Image]] with the minimum requirements
-- Make a read-only copy of the Windows VM available to your cluster node(s) to use with a [[qemu overlay file|qemu-overlay-file]]
-- Get the read-only Windows VM running on your cluster node from a [[qemu-kvm command line|qemu‐kvm-command-line]].
-- Connect to the Windows VM via RDP to verify RDP functionality.  Use Remmina or similar.
 
 
