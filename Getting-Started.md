@@ -20,7 +20,7 @@ These prerequisites are only for the "getting started" portion of the install wh
 - Reverse proxy enabled to test connections to guacamole server running on cluster node
 
 ## Step 1:   Get a Windows VM running on a compute node
-- [[Create a Windows VM|Create-a-Windows-VM-Image]] with at least the minimum requirements.  As explained in the [[instructions|Create-a-windows-VM-Image]] that you most likely will not be able to create this VM on a cluster node.  It will need to be created elsewhere.
+- [[Create a Windows VM|Create-a-Windows-VM-Image]] with at least the minimum requirements.  As explained in the [[instructions|Create-a-windows-VM-Image]], you most likely will not be able to create this VM on a cluster node.  It will need to be created elsewhere.
 - Make a read-only copy of the new Windows VM to use with a [[qemu overlay file|qemu-overlay-file]]
 - From an interactive session (for simplicity) get the read-only Windows VM running on your cluster node from a [[qemu-kvm command line|qemu‐kvm-command-line]].
 - Connect to the Windows VM via RDP to verify RDP functionality.  Use Remmina, FreeRDP, etc to connect via RDP to the VM.
