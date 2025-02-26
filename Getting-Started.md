@@ -26,12 +26,13 @@ These prerequisites are only for the "getting started" portion of the install wh
 - Connect to the Windows VM via RDP to verify RDP functionality.  Use Remmina, FreeRDP, etc to connect via RDP to the VM.
 
 ## Step 2:  Build and configure guacamole
+
 - Download 7lbd
 - On a node with Internet, compile, download, and build all of the code by running the build script in the 7lbd_apps folder:
 ```bash
 build_7lbd_apps.sh.
 ```  
-Internet is only required to download containers, NodeJS modules and other steps contained in the build_7lbd_apps.sh script.  Once this step is complete, you can run the remaining steps on any node.
+Internet is only required to download containers, NodeJS modules and other steps contained in the build_7lbd_apps.sh script.  Once this step is complete, you can run the remaining installation steps on any node.
 - Update config.sh with relevant information.  There is help and context in the config.sh file.
 
 
