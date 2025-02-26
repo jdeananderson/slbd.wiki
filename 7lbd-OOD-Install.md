@@ -46,7 +46,7 @@ qemu-img create -f qcow2 -b /apps/.vd/latest.qcow2 -F qcow2 ${JOB_TMP_DIR}/overl
     -rtc base=localtime \
     -usb -device usb-tablet
 ```
-When in production, you will need the -smbios line to insert the username and password into the VM.  During the initial testing phase, this is not necessary, but will be needed for production.
+When in production, you will need the -smbios line to insert the username and password into the VM.  During the initial testing phase, this line is not necessary.
 
 ### samba_start.sh
 - You will need to update the generated samba config inside the script to match your own desired share names and folders.  The permissions and other configuration information should not be affected.  See the article on [[user file access|user file access]] for more information.
