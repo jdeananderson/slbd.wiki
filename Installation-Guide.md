@@ -1,16 +1,14 @@
 # Installation Guide
-## Prerequisites
+7lbd has a large number of moving parts.  This installation guide will help break down the process.  The process is broken down into xxx sections:
 
-### On the OnDemand Server
-- Open OnDemand Server with Slurm scheduler
-- Functioning reverse proxy
+[[Getting Started|Getting Started]]
+Build a Windows VM and get it running on on a cluster node
+Build and test the Guacamole client and server components
 
-### On cluster nodes
-- Virtualization must be enabled
-- qemu-kvm
-- smbd must be installed, but not configured or running
-- container support (apptainer or similar)
-- node.js
+[[Install ISO NETNS Spank Plugin| ISO NETNS Install]]
+Install, configure, and test the ISO NETNS plugin to create a network namespace for Slurm jobs.
+
+[[Install the 7lbd Open OnDemand application| 7lbd OOD Install]]
 
 ## Step-by-Step Installation
 1. Step 1
