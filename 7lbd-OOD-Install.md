@@ -23,7 +23,7 @@ export tls_proxy_enabled=1
 ```
 qemu-img create -f qcow2 -b /apps/.vd/latest.qcow2 -F qcow2 ${JOB_TMP_DIR}/overlay_image.qcow2
 ```
-- Update the #Launch QEMU section of your code with your settings.  They may be similar to what we used, but differences are expected.  See the article on [[qemu-kvm parameters|qemu-kvm]] for more discussion.
+- Update the #Launch QEMU section of your code with your settings.  They may be similar to what we used, but differences are expected.  See the article on [[qemu-kvm parameters|qemu‐kvm-command-line]] for more discussion.
 ### samba_start.sh
 - You will need to update the generated samba config inside the script to match your own desired share names and folders.  The permissions and other configuration information should not be affected.  See the article on [[user file access|user file access]] for more information.
 ```
