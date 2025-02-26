@@ -57,4 +57,4 @@ This folder contains the Guacamole connector, the guacd container and the Guacam
 ### Read-only VM image
 The read-only Windows VM image should also be placed in a network share somewhere that can be accessed by all nodes and users that will be running 7lbd jobs.  Make sure that the permissions to the VM file is set to read-only.
 ### Test new code locations
-Now, update your config.sh in the 7lbd_getting_started folder and re-run guacd-test-suite.sh to make sure that everything works.
+Now, update your config.sh in the 7lbd_getting_started folder and re-run guacd-test-suite.sh as in step 3 above to make sure that everything still works with all of the new paths.
