@@ -12,11 +12,6 @@
 - container support (apptainer or similar)
 - node.js
 - Slurm spank plugin support
-## System Requirements
-- Operating System compatibility
-- Hardware requirements
-- Software dependencies
-- Network requirements
 
 ## Step-by-Step Installation
 1. Step 1
