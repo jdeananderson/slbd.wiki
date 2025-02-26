@@ -1,5 +1,3 @@
-# VNC Access
-
 VNC provides alternate remote desktop access to Windows instances through 7lbd but has notable performance limitations:
 - Significant mouse lag and poor overall performance 
 - Guacamole is the recommended browser connection method
