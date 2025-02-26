@@ -56,4 +56,5 @@ URL for HTML5 Guacamole session: https://ondemand.example.edu/node/server1.examp
 This folder contains the Guacamole connector, the guacd container and the Guacamole web client.  It is over 100 MB and should belong where all of your other apps are located.
 ### Read-only VM image
 The read-only Windows VM image should also be placed in a network share somewhere that can be accessed by all nodes and users that will be running 7lbd jobs.  Make sure that the permissions to the VM file is set to read-only.
-### Now, update your config.sh in the 7lbd_getting_started folder and re-run guacd-test-suite.sh to make sure that everything works.
+### Test new code locations
+Now, update your config.sh in the 7lbd_getting_started folder and re-run guacd-test-suite.sh to make sure that everything works.
