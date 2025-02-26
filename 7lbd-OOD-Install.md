@@ -18,6 +18,12 @@ export tls_proxy_enabled=1
 
 - win_user="user1" must contain the username of the user account on the Windows VM.  For the Windows password, you can either set it manually for testing, or allow it to be generated randomly like it will be in production.
 
+### script.sh.erb
+- update the qemu-img command that creates your overlay file to include the path to your read-only VM file.
+```
+qemu-img create -f qcow2 -b /apps/.vd/latest.qcow2 -F qcow2 ${JOB_TMP_DIR}/overlay_image.qcow2
+```
+- Update the #Launch QEMU section of your code with your settings.  They may be similar to what we used, but differences are expected.  See the article on [[qemu-kvm parameters|qemu-kvm]] for more discussion.
 ### samba_start.sh
 - You will need to update the generated samba config inside the script to match your own desired share names and folders.  The permissions and other configuration information should not be affected.  See the article on [[user file access|user file access]] for more information.
 ```
