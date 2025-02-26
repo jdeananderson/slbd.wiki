@@ -3,6 +3,7 @@
 
 ### On the OnDemand Server
 - Open OnDemand Server with Slurm scheduler
+- Functioning reverse proxy
 - Slurm spank plugin support
 
 ### On cluster nodes
