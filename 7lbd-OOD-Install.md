@@ -17,3 +17,31 @@ export tls_proxy_enabled=1
 - export s7lbd_dir="/apps/7lbd/7lbd.v0.4.4" will need the path to your Guacamole apps directory where the Guacamole client, connector and guacd container are located.
 
 - win_user="user1" must contain the username of the user account on the Windows VM.  For the Windows password, you can either set it manually for testing, or allow it to be generated randomly like it will be in production.
+
+### samba_start.sh
+- You will need to update the generated samba config inside the script to match your own desired share names and folders.  The permissions and other configuration information should not be affected.  See the article on [[user file access|user file access]] for more information.
+```
+[home]
+   path = /home/$SLURM_JOB_USER
+   read only = no
+   guest ok = yes
+   guest only = yes
+   create mask = 0777
+   directory mask = 0777
+
+[groups]
+   path = /home/$SLURM_JOB_USER/groups
+   read only = no
+   guest ok = yes
+   guest only = yes
+   create mask = 0777
+   directory mask = 0777
+
+[nobackup]
+   path = /home/$SLURM_JOB_USER/nobackup
+   read only = no
+   guest ok = yes
+   guest only = yes
+   create mask = 0777
+   directory mask = 0777
+```
