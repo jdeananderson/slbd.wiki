@@ -50,9 +50,10 @@ URL for HTML5 Guacamole session: https://ondemand.example.edu/node/server1.examp
 - Output from the guacd container should also go to stdout
 - Output from the RDP connector will go to a log file in the job tmp folder.  The location of the log will be output to the stdout terminal.
 
-## Step 4:  Put the Guacamole client / server code & the VM in a shared location
+## Step 4:  Put the Guacamole client / server code and the VM in a shared location
 - In case not done previously, the next step is to copy or move the 7lbd files to a location that all users and nodes that need to run 7lbd can read them
 ### 7lbd_apps
 This folder contains the Guacamole connector, the guacd container and the Guacamole web client.  It is over 100 MB and should belong where all of your other apps are located.
 ### Read-only VM image
 The read-only Windows VM image should also be placed in a network share somewhere that can be accessed by all nodes and users that will be running 7lbd jobs.  Make sure that the permissions to the VM file is set to read-only.
+### Now, update your config.sh in the 7lbd_getting_started folder and re-run guacd-test-suite.sh to make sure that everything works.
