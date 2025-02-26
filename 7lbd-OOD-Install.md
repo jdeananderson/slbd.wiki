@@ -23,7 +23,31 @@ export tls_proxy_enabled=1
 ```
 qemu-img create -f qcow2 -b /apps/.vd/latest.qcow2 -F qcow2 ${JOB_TMP_DIR}/overlay_image.qcow2
 ```
-- Update the #Launch QEMU section of your code with your settings.  They may be similar to what we used, but differences are expected.  See the article on [[qemu-kvm parameters|qemu‐kvm-command-line]] for more discussion.
+- Update the qemu-kvm section of the script.sh.erb with your settings.  They may be similar to what we used, but differences are expected.  See the article on [[qemu-kvm parameters|qemu‐kvm-command-line]] for more discussion.  This part of the code looks like this:
+```
+# Launch QEMU
+/usr/libexec/qemu-kvm \
+    -name guest=${USER}_${job_uuid}_win11,debug-threads=on \
+    -machine pc-q35-rhel9.4.0 \
+    -smbios file=${script_path}/smbios_data.bin \
+    -drive if=pflash,format=raw,readonly=on,file=/usr/share/edk2/ovmf/OVMF_CODE.fd \
+    -device ich9-ahci,id=sata_controller \
+    -drive file=${JOB_TMP_DIR}/overlay_image.qcow2,format=qcow2,if=none,id=drive0 \
+    -device ide-hd,drive=drive0,bus=sata_controller.0 \
+    -m 8G \
+    -cpu max \
+    -smp 5 \
+    -device virtio-net-pci,netdev=net0 \
+    -netdev user,id=net0,net=169.254.100.0/24,dhcpstart=169.254.100.15,host=169.254.100.2,hostfwd=tcp::3389-:3389 \
+    -boot c \
+    -vga none \
+    -device virtio-gpu-pci \
+    -vnc unix:${JOB_TMP_DIR}/vnc.socket,lossy=on,non-adaptive=on \
+    -rtc base=localtime \
+    -usb -device usb-tablet
+```
+
+
 ### samba_start.sh
 - You will need to update the generated samba config inside the script to match your own desired share names and folders.  The permissions and other configuration information should not be affected.  See the article on [[user file access|user file access]] for more information.
 ```
