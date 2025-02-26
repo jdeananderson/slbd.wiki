@@ -36,4 +36,8 @@ Since we will be using randomly generated job-specific credentials, we do not wa
 * Machine will reboot and will finally come up with a login prompt.
 * Log in using username and password set earlier.
 
-* Create a standard user account.  This will be the account that all of the standard users will use when they use the machine.  Choose a username that is appropriate for all users to share.  Something like user1, or perhaps something site specific.  The password set for this account will be used any time the VM is booted without the SMBIOS flags used by the OnDemand job to tell the VM to change the password of this user at boot.  Make sure to log in as this user and set sane settings and defaults for this account.  These settings and defaults will be shared by everyone using this image.
+* Create a standard user account.  This will be the account that all of the standard users will use when they use the machine.  Choose a username that is appropriate for all users to share.  Something like user1, or perhaps something site specific.    
+
+Make sure to log in as this user and set sane settings and defaults for this account.  These settings and defaults will be shared by everyone using this image.
+
+Initially, set the password for the shared account to something that will be used for testing, since the password will be stored plain text in the test configs.  Once you get past the initial testing phase, change the password to something more secure and permanent.  This more permanent password will be used any time the VM is booted without the SMBIOS flags used by the OnDemand job to tell the VM to change the password of this user at boot.  Only administrators will use the permanent password to install software or make changes to the image.
