@@ -1,5 +1,6 @@
 Using 7lbd, users have access to all of their network files from inside of the Windows VM.  
 
+## SMBD in a network namespace
 7lbd launches smbd inside the network namespace as the user who ran the Open OnDemand job.  There are two key reasons why smbd is run inside a network namespace:
 
 1)  It will not be possible to run smbd as a non-root user unless launched inside a network namespace.  
@@ -11,3 +12,16 @@ The smbd server running in the OOD job has no access to network resources outsid
 What is the "gnutils_fips_override"?
 When smbd is run on a host that uses FIPS, then smbd is going to be held to certain standards for authentication and encryption.  In our case, smbd is indeed running on a host that is running in FIPS mode, but the network SMBD is talking on is an isolated network namespace with no external routes.  In this case, we allow connections to smbd inside the network namespace without any authentication.  Smbd does not allow this behavior when it detects FIPS mode, so in this case we used a library that overrides this behavior and allows smbd to operate without authentication while in FIPS mode.  We urge extreme caution when setting this up.  We are not your compliance officer or auditor and make no guarantees.
 
+## The samba_start.sh script
+The samba_start.sh script is run as part of the Open OnDemand job.  it creates a samba config and starts smbd as the user inside the network namespace.  Edit the shares in the generated config to match whatever shares you want to create for your users.
+
+The following is an example share.  In this case, we are creating a share for the user's home space.  Note that we are allowing full guest access.  This is so the user1 user on the Windows VM can access the samba share without any authentication.  Why is no authentication okay in this situation? As discussed above, only processes inside the job running in the network namespace can access this smbd server.
+```
+[home]
+   path = /home/$SLURM_JOB_USER
+   read only = no
+   guest ok = yes
+   guest only = yes
+   create mask = 0777
+   directory mask = 0777
+```
