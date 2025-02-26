@@ -20,9 +20,31 @@ These prerequisites are only for the "getting started" portion of the install wh
 - Reverse proxy enabled to test connections to guacamole server running on cluster node
 
 ## Step 1:   Get a Windows VM running on a compute node
-- [[Create a Windows VM|Create-a-Windows-VM-Image]] with at least the minimum requirements.  As explained in the [[instructions|Create-a-windows-VM-Image]], you most likely will not be able to create this VM on a cluster node.  It will need to be created elsewhere.
-- Make a read-only copy of the new Windows VM to use with a [[qemu overlay file|qemu-overlay-file]]
-- From an interactive session (for simplicity) get the read-only Windows VM running on your cluster node from a [[qemu-kvm command line|qemu‐kvm-command-line]].
+- This is probably the most painful part of the install, getting a Windows VM running on a cluster node.
+- [[Create a Windows VM|Create-a-Windows-VM-Image]] with at least the minimum requirements.  As explained in the [[instructions|Create-a-windows-VM-Image]], you most likely will not be able to create this VM on a cluster node.  It will need to be created elsewhere, and then copied to cluster storage.
+- Make a working copy of the new Windows VM to play with on the cluster.  This copy is just in case something gets corrupted so you don't have to start over installing Windows again.
+- From an interactive session (for simplicity) get the read-only Windows VM running on your cluster node from a [[qemu-kvm command line|qemu‐kvm-command-line]].  You can start with this as a baseline:
+```
+# Launch QEMU
+/usr/libexec/qemu-kvm \
+    -name guest=${USER}_${job_uuid}_win11,debug-threads=on \
+    -machine pc-q35-rhel9.4.0 \
+    -drive if=pflash,format=raw,readonly=on,file=/usr/share/edk2/ovmf/OVMF_CODE.fd \
+    -device ich9-ahci,id=sata_controller \
+    -drive file=${JOB_TMP_DIR}/overlay_image.qcow2,format=qcow2,if=none,id=drive0 \
+    -device ide-hd,drive=drive0,bus=sata_controller.0 \
+    -m 8G \
+    -cpu max \
+    -smp 5 \
+    -device virtio-net-pci,netdev=net0 \
+    -netdev user,id=net0,net=169.254.100.0/24,dhcpstart=169.254.100.15,host=169.254.100.2,hostfwd=tcp::3389-:3389 \
+    -boot c \
+    -vga none \
+    -device virtio-gpu-pci \
+    -vnc unix:${JOB_TMP_DIR}/vnc.socket,lossy=on,non-adaptive=on \
+    -rtc base=localtime \
+    -usb -device usb-tablet
+```
 - Connect to the Windows VM via RDP to verify RDP functionality.  Use Remmina, FreeRDP, etc to connect via RDP to the VM.
 
 ## Step 2:  Build and configure guacamole
