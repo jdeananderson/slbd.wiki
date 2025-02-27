@@ -41,7 +41,10 @@ OVMF_FIRMWARE="/usr/share/edk2/ovmf/OVMF_CODE.fd"
 DISK_IMAGE="/home/ja56/win11/win11test_no_msoffice.qcow2"
 MACHINE_TYPE="pc-q35-rhel9.4.0"
 ```
-- Connect to the Windows VM via RDP to verify RDP functionality.  Use Remmina, FreeRDP, etc to connect via RDP to the VM.
+Once vm_test.sh has been updated with your information, run vm_test.sh.  If everything is working correctly, this script should:
+- Run the Windows VM using qemu-kvm
+- Start websockify and provide a URL to access the VNC console of the VM
+If everything is running correctly, connect either through a web browswer via the OOD reverse proxy, or use vncviewer to 127.0.0.1:1.  See the code for more details.
 
 ## Step 2:  Build and configure guacamole
 
