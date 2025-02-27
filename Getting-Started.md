@@ -19,11 +19,13 @@ These prerequisites are only for the "getting started" portion of the install wh
 ### On OnDemand server(s)
 - Reverse proxy enabled to test connections to guacamole server running on cluster node
 
-## Step 1:   Get a Windows VM running on a compute node
+## Step 1:   Get a bare bones Windows VM running on a compute node
 - This is probably the most painful part of the install, getting a Windows VM running on a cluster node.
 - [[Create a Windows VM|Create-a-Windows-VM-Image]] with at least the minimum requirements.  As explained in the [[instructions|Create-a-windows-VM-Image]], you most likely will not be able to create this VM on a cluster node.  It will need to be created elsewhere, and then copied to cluster storage.
 - Make a working copy of the new Windows VM to play with on the cluster.  This copy is just in case something gets corrupted so you don't have to start over installing Windows again.  Make sure to shut down the VM gracefully if at all possible.  Killing the process of a read-write VM can cause the OS to have issues at next boot.
-- In the 7lbd_getting_started directory of the downloaded code, edit the vm_test.sh script.  The purpose of this script is to help find the commands needed to get a Windows VM running with qemu-kvm from the command line.  It may take some tweaking to get it to work.  Realize that the noVNC connection here is not encrypted.  This is a quick, temporary situation just to verify that the VM is booting.  There are two options here for connecting to the VNC console of the Windows VM, either using Open OnDemand's noVNC client, or using a redirected display, run vncviewer to connect.
+- In the 7lbd_getting_started directory of the downloaded code, edit the vm_test.sh script.  The purpose of this step is just to verify that your Windows VM will boot successfully on your cluster.  It may take some tweaking to get it to work.  Realize that the noVNC connection here is not encrypted.  This is a quick, temporary situation just to verify that the VM is booting.  There are two options here for connecting to the VNC console of the Windows VM, either using Open OnDemand's noVNC client, or vncviewer trough a redirected display.
+
+Next, update the code in vm_test.sh with your relevant information:
 
 To use noVNC, update the following with your Open OnDemand server to use the OOD reverse proxy to access your VNC console:
 ```
@@ -44,9 +46,11 @@ MACHINE_TYPE="pc-q35-rhel9.4.0"
 Once vm_test.sh has been updated with your information, run vm_test.sh.  If everything is working correctly, this script should:
 - Run the Windows VM using qemu-kvm
 - Start websockify and provide a URL to access the VNC console of the VM
-If everything is running correctly, connect either through a web browswer via the OOD reverse proxy, or use vncviewer to 127.0.0.1:1.  See the code for more details.
+If everything is running correctly, connect either through a web browswer via the OOD reverse proxy, or use vncviewer to 127.0.0.1:1.  The output of the vm_test.sh script will give the addresses to connect to for both methods.
 
-## Step 2:  Build and configure guacamole
+## Step 2:  Add networking and RDP to the Windows VM
+
+## Step 3:  Build and configure guacamole
 
 - Download 7lbd
 - On a node with Internet, compile, download, and build all of the code by running the build script in the 7lbd_apps folder:
