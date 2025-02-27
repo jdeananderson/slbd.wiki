@@ -29,7 +29,11 @@ To use noVNC, update the following with your Open OnDemand server to use the OOD
 ```
 ONDEMAND_SERVER="https://ondemand.rc.byu.edu"
 ```
-- Update the following paths in vm_test.sh.  
+Update the following paths in vm_test.sh: 
+- QEMU_EXEC: Path to the qemu-kvm binary
+- OVMF_FIRMWARE: Path to the UEFI boot code
+- DISK_IMAGE: Path to the qemu disk image to boot
+- MACHINE_TYPE: Type of VM hardware.  Must be recent enough to support Windows 11.
 ```
 # Set environment variables for VM paths and parameters
 QEMU_EXEC="/usr/libexec/qemu-kvm"
