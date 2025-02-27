@@ -23,28 +23,19 @@ These prerequisites are only for the "getting started" portion of the install wh
 - This is probably the most painful part of the install, getting a Windows VM running on a cluster node.
 - [[Create a Windows VM|Create-a-Windows-VM-Image]] with at least the minimum requirements.  As explained in the [[instructions|Create-a-windows-VM-Image]], you most likely will not be able to create this VM on a cluster node.  It will need to be created elsewhere, and then copied to cluster storage.
 - Make a working copy of the new Windows VM to play with on the cluster.  This copy is just in case something gets corrupted so you don't have to start over installing Windows again.  Make sure to shut down the VM gracefully if at all possible.  Killing the process of a read-write VM can cause the OS to have issues at next boot.
-- In the 7lbd_getting_started directory of the downloaded code, edit the vm_test.sh script.  The purpose of this script is to help find the commands needed to get a Windows VM running with qemu-kvm from the command line.  It may take some tweaking to get it to work.  Realize that the noVNC connection here is not encrypted.  This is a quick, temporary situation just to verify that the VM is booting.
-Update the following with your Open OnDemand server that you will use a reverse proxy to access your VNC console:
+- In the 7lbd_getting_started directory of the downloaded code, edit the vm_test.sh script.  The purpose of this script is to help find the commands needed to get a Windows VM running with qemu-kvm from the command line.  It may take some tweaking to get it to work.  Realize that the noVNC connection here is not encrypted.  This is a quick, temporary situation just to verify that the VM is booting.  There are two options here for connecting to the VNC console of the Windows VM, either using Open OnDemand's noVNC client, or using a redirected display, run vncviewer to connect.
+
+To use noVNC, update the following with your Open OnDemand server to use the OOD reverse proxy to access your VNC console:
 ```
 ONDEMAND_SERVER="https://ondemand.rc.byu.edu"
 ```
-- This is example code from vm_test.sh.  It will give you a place to start.
+- Update the following paths in vm_test.sh.  
 ```
-/usr/libexec/qemu-kvm \
-    -name guest=${USER}_insecure_vm_test_win11,debug-threads=on \
-    -machine pc-q35-rhel9.4.0 \
-    -drive if=pflash,format=raw,readonly=on,file=/usr/share/edk2/ovmf/OVMF_CODE.fd \
-    -device ich9-ahci,id=sata_controller \
-    -drive file=/home/ja56/win11/win11test_no_rdp.qcow2,format=qcow2,if=none,id=drive0 \
-    -device ide-hd,drive=drive0,bus=sata_controller.0 \
-    -m 8G \
-    -cpu max \
-    -smp 5 \
-    -boot c \
-    -vnc 127.0.0.1:1 \
-    -rtc base=localtime \
-    -usb -device usb-tablet &
-
+# Set environment variables for VM paths and parameters
+QEMU_EXEC="/usr/libexec/qemu-kvm"
+OVMF_FIRMWARE="/usr/share/edk2/ovmf/OVMF_CODE.fd"
+DISK_IMAGE="/home/ja56/win11/win11test_no_msoffice.qcow2"
+MACHINE_TYPE="pc-q35-rhel9.4.0"
 ```
 - Connect to the Windows VM via RDP to verify RDP functionality.  Use Remmina, FreeRDP, etc to connect via RDP to the VM.
 
