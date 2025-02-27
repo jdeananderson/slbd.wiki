@@ -23,32 +23,28 @@ These prerequisites are only for the "getting started" portion of the install wh
 - This is probably the most painful part of the install, getting a Windows VM running on a cluster node.
 - [[Create a Windows VM|Create-a-Windows-VM-Image]] with at least the minimum requirements.  As explained in the [[instructions|Create-a-windows-VM-Image]], you most likely will not be able to create this VM on a cluster node.  It will need to be created elsewhere, and then copied to cluster storage.
 - Make a working copy of the new Windows VM to play with on the cluster.  This copy is just in case something gets corrupted so you don't have to start over installing Windows again.  Make sure to shut down the VM gracefully if at all possible.  Killing the process of a read-write VM can cause the OS to have issues at next boot.
-- In the 7lbd_getting_started directory, edit the vm_test.sh script.  The purpose of this script is to help find the commands needed to get a Windows VM running with qemu-kvm from the command line.  It may take some tweaking to get it to work.  Realize that the noVNC connection here is not encrypted.  This is a quick, temporary situation just to verify that the VM is booting.
+- In the 7lbd_getting_started directory of the downloaded code, edit the vm_test.sh script.  The purpose of this script is to help find the commands needed to get a Windows VM running with qemu-kvm from the command line.  It may take some tweaking to get it to work.  Realize that the noVNC connection here is not encrypted.  This is a quick, temporary situation just to verify that the VM is booting.
 Update the following with your Open OnDemand server that you will use a reverse proxy to access your VNC console:
 ```
 ONDEMAND_SERVER="https://ondemand.rc.byu.edu"
 ```
-- From an interactive session (for simplicity) get the Windows VM running on your cluster node from a [[qemu-kvm command line|qemu‐kvm-command-line]].  Just so you are aware, just because a qemu-kvm process has started, that does not mean that the VM is booting. You can start with this as a baseline:
+- This is example code from vm_test.sh.  It will give you a place to start.
 ```
-# Launch QEMU
 /usr/libexec/qemu-kvm \
-    -name guest=${USER}_${job_uuid}_win11,debug-threads=on \
+    -name guest=${USER}_insecure_vm_test_win11,debug-threads=on \
     -machine pc-q35-rhel9.4.0 \
     -drive if=pflash,format=raw,readonly=on,file=/usr/share/edk2/ovmf/OVMF_CODE.fd \
     -device ich9-ahci,id=sata_controller \
-    -drive file=${JOB_TMP_DIR}/overlay_image.qcow2,format=qcow2,if=none,id=drive0 \
+    -drive file=/home/ja56/win11/win11test_no_rdp.qcow2,format=qcow2,if=none,id=drive0 \
     -device ide-hd,drive=drive0,bus=sata_controller.0 \
     -m 8G \
     -cpu max \
     -smp 5 \
-    -device virtio-net-pci,netdev=net0 \
-    -netdev user,id=net0,net=169.254.100.0/24,dhcpstart=169.254.100.15,host=169.254.100.2,hostfwd=tcp::3389-:3389 \
     -boot c \
-    -vga none \
-    -device virtio-gpu-pci \
-    -vnc unix:${JOB_TMP_DIR}/vnc.socket,lossy=on,non-adaptive=on \
+    -vnc 127.0.0.1:1 \
     -rtc base=localtime \
-    -usb -device usb-tablet
+    -usb -device usb-tablet &
+
 ```
 - Connect to the Windows VM via RDP to verify RDP functionality.  Use Remmina, FreeRDP, etc to connect via RDP to the VM.
 
