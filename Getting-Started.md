@@ -23,6 +23,11 @@ These prerequisites are only for the "getting started" portion of the install wh
 - This is probably the most painful part of the install, getting a Windows VM running on a cluster node.
 - [[Create a Windows VM|Create-a-Windows-VM-Image]] with at least the minimum requirements.  As explained in the [[instructions|Create-a-windows-VM-Image]], you most likely will not be able to create this VM on a cluster node.  It will need to be created elsewhere, and then copied to cluster storage.
 - Make a working copy of the new Windows VM to play with on the cluster.  This copy is just in case something gets corrupted so you don't have to start over installing Windows again.  Make sure to shut down the VM gracefully if at all possible.  Killing the process of a read-write VM can cause the OS to have issues at next boot.
+- In the 7lbd_getting_started directory, edit the vm_test.sh script.  The purpose of this script is to help find the commands needed to get a Windows VM running with qemu-kvm from the command line.  It may take some tweaking to get it to work.  Realize that the noVNC connection here is not encrypted.  This is a quick, temporary situation just to verify that the VM is booting.
+Update the following with your Open OnDemand server that you will use a reverse proxy to access your VNC console:
+```
+ONDEMAND_SERVER="https://ondemand.rc.byu.edu"
+```
 - From an interactive session (for simplicity) get the Windows VM running on your cluster node from a [[qemu-kvm command line|qemu‐kvm-command-line]].  Just so you are aware, just because a qemu-kvm process has started, that does not mean that the VM is booting. You can start with this as a baseline:
 ```
 # Launch QEMU
