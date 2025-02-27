@@ -65,7 +65,7 @@ Loads SMBIOS (System Management BIOS) data from a binary file, passing the rando
 - `pflash`: Persistent flash memory interface
 - `readonly=on`: Prevents modifications to the UEFI firmware
 - Uses standard OVMF (Open Virtual Machine Firmware) code
-- Windows 11 typically requires UEFI firmware. This option is highly recommended.
+- Windows 11 typically requires UEFI firmware. Using standard bios is possible but requires a great deal of non-Microsoft trickery.
 - The VM will not boot without the appropriate UEFI firmware.  Your path may vary.
 
 ## Storage Controller
