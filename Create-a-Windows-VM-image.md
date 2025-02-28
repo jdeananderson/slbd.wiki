@@ -51,3 +51,8 @@ Next we will install the Virtio Drivers on your VM.  Windows will run on a qemu 
 * Shutdown the VM and add the ISO CDRom to your image.  (Using virt-manager, add hardware, storage, Select custom storage, browse to downloaded ISO, device type is CD-ROM, "Finish")
 * Boot the VM with the CD-ROM mounted.  Log in as Administrator and go to the CD-ROM drive.  Double-click on the virtio-win-gt-x64 installer and go through the installer.
 * See this page for additional instructions, links, etc. [[https://pve.proxmox.com/wiki/Windows_VirtIO_Drivers]]
+
+win_turn_on_rdp.ps1 script
+win_userconfig.ps1 script
+win_set_perm.ps1 script
+win_create_sched.ps1 script
