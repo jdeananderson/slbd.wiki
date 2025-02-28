@@ -48,4 +48,5 @@ Initially, set the password for the shared account to something that will be use
 Next we will install the Virtio Drivers on your VM.  Windows will run on a qemu machine, and the Virtio drivers are custom drivers specifically written by the open source community to make Windows run well on a qemu machine.  
 
 * Download  the driver ISO from fedora here:  [[https://fedorapeople.org/groups/virt/virtio-win/direct-downloads/stable-virtio/virtio-win.iso]]
-* Shutdown the VM and add the ISO CDRom to your image.  (Using virt-manager, add hardware, storage, Select custom storage, browse to downloaded ISO, device type is CD-ROM.)
+* Shutdown the VM and add the ISO CDRom to your image.  (Using virt-manager, add hardware, storage, Select custom storage, browse to downloaded ISO, device type is CD-ROM, "Finish")
+* Follow the instructions on this page to install the drivers [[https://pve.proxmox.com/wiki/Windows_VirtIO_Drivers]]
