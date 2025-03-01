@@ -47,6 +47,7 @@ Once vm_test.sh has been updated with your information, run vm_test.sh.  If ever
 - Run the Windows VM using qemu-kvm
 - Start websockify and provide a URL to access the VNC console of the VM
 If everything is running correctly, connect either through a web browswer via the OOD reverse proxy, or use vncviewer to 127.0.0.1:1.  The output of the vm_test.sh script will give the addresses to connect to for both methods.
+- All we are looking for here is that you have graphical access to the VNC console of the VM you copied over.
 
 ## Step 2:  Add networking and RDP to the Windows VM
 
