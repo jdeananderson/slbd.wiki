@@ -66,12 +66,12 @@ The win_userconfig.ps1 PowerShell script will be configured by the 7lbd_win_setu
 
 To run the 7lbd_win_setup.ps1 script, first copy the 7lbd_win_setup.ps1 script and the win_userconfig.ps1 script onto your VM.  If your VM has network, then download the files and put them in the same directory, then run the setup script.  If your VM does not have network, mount the provided scripts.iso as a CD-ROM to your VM.
 
-Windows treats PowerShell scripts very different than Linux treats Bash scripts.  Windows will not let users run whatever code they want, even if they have read and execute permissions.  PowerShell execution has to be granted before scripts can be run.  Run Powershell as Administrator, and then issue the following command:
+By default, Windows treats PowerShell scripts very different than Linux treats Bash scripts.  Unless permitted, Windows will not let users run whatever code they want, even if they have read and execute permissions.  PowerShell execution has to be granted before scripts can be run.  To temporarily allow scripts to be run, run a Powershell terminal as Administrator, and then issue the following command:
 
 ```PowerShell
 Set-ExecutionPolicy Bypass -Scope Process -Force
 ```
-This will make it so all PowerShell scripts run in that PowerShell console will actually run.  Go to the directory that contains the two PowerShell scripts and run 7lbd_win_setup.ps1.  It should complete the rest of the configuration tasks for you.
+This will make it so all PowerShell scripts will temporarily run from that PowerShell console.  From that enabled PowerShell console, cd to the directory that contains the two PowerShell scripts and run 7lbd_win_setup.ps1.  It should complete the rest of the configuration tasks for you.
 
 Use the following command, with whatever username you named your shared user account
 ```PowerShell
