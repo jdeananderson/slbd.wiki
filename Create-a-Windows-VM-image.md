@@ -45,7 +45,7 @@ Make sure to log in as this user and set sane settings and defaults for this acc
 Initially, set the password for the shared account to something that will be used for testing, since the password will be stored plain text in the test configs.  Once you get past the initial testing phase, change the password to something more secure and permanent.  This more permanent password will be used any time the VM is booted without the SMBIOS flags used by the OnDemand job to tell the VM to change the password of this user at boot.  Only administrators will use the permanent password to install software or make changes to the image.
 
 ### Install Virtio drivers
-Next we will install the Virtio Drivers on your VM.  Windows will run on a qemu machine, and the Virtio drivers are custom drivers specifically written by the open source community to make Windows run well on a qemu machine.  
+Next we will install the Virtio Drivers on your VM.  Windows will run under qemu, and the Virtio drivers are custom drivers specifically written by the open source community to make Windows run well on qemu.  
 
 * Download  the driver ISO from fedora here:  [[https://fedorapeople.org/groups/virt/virtio-win/direct-downloads/stable-virtio/virtio-win.iso]]
 * Shutdown the VM and add the ISO CDRom to your image.  (Using virt-manager, add hardware, storage, Select custom storage, browse to downloaded ISO, device type is CD-ROM, "Finish")
