@@ -21,11 +21,7 @@
 - Threat model
 
 ## Authentication
-```javascript
-// Example authentication flow
-const auth = new Auth(config);
-const token = await auth.authenticate(credentials);
-```
+There are 3 different connectors, and each of them have separate security measures associated with each connector.  None of the internal services like smbd, RDP, guacd, etc are directly exposed on the cluster's network.  All job processes can only talk in the job's network namespace, and require talking through a connector in order to communicate with the outside world.  
 
 ## Authorization
 - Role-based access control
