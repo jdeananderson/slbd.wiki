@@ -49,9 +49,7 @@ Once vm_test.sh has been updated with your information, run vm_test.sh.  If ever
 If everything is running correctly, connect either through a web browswer via the OOD reverse proxy, or use vncviewer to 127.0.0.1:1.  The output of the vm_test.sh script will give the addresses to connect to for both methods.
 - All we are looking for here is that you have graphical access to the VNC console of the VM you copied over.
 
-## Step 2:  Add networking and RDP to the Windows VM
-
-## Step 3:  Build and configure guacamole
+## Step 2:  Build and configure guacamole
 
 - Download 7lbd
 - On a node with Internet, compile, download, and build all of the code by running the build script in the 7lbd_apps folder:
@@ -59,6 +57,7 @@ If everything is running correctly, connect either through a web browswer via th
 build_7lbd_apps.sh.
 ```  
 Internet is only required to download containers, NodeJS modules and other steps contained in the build_7lbd_apps.sh script.  Once this step is complete, you can run the remaining installation steps on any node.
+- Make your VM file read-only.
 - Update config.sh with relevant information.  There is help and context in the config.sh file.
 
 
