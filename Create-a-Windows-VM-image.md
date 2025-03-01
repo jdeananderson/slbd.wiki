@@ -53,20 +53,20 @@ Next we will install the Virtio Drivers on your VM.  Windows will run under qemu
 * See this page for additional instructions, links, etc. [[https://pve.proxmox.com/wiki/Windows_VirtIO_Drivers]]
 
 
-### Make customizations for changing passwords when the machine boots
+### Adding startup scripts to Windows VM to change password when the machine boots
 The 7lbd_win_setup.ps1 script is used to make most of the customizations needed to make a Windows VM work with 7lbd.  It:
 1. Creates necessary folder structure
 2. Copies win_userconfig.ps1 to the correct location
 3. Sets proper permissions on the script
-4. Enables Remote Desktop and adds specified user to the Remote Desktop Users group
-5. Creates a scheduled task to run the user configuration script at startup
+4. Enables Remote Desktop and adds user1 (or specified user) to the Remote Desktop Users group
+5. Creates a scheduled task to run the user configuration (password change) script at startup
 6. Verifies all actions were completed successfully
 
-The win_userconfig.ps1 PowerShell script will be configured by the 7lbd_win_setup.ps1 script to run at VM boot and update the password to the temporary password provided by Open OnDemand.
+The win_userconfig.ps1 PowerShell script will be configured by the 7lbd_win_setup.ps1 script to run at VM boot to change the password to the temporary password provided by Open OnDemand.
 
-To run the 7lbd_win_setup.ps1 script, first get the 7lbd_win_setup.ps1 script and the win_userconfig.ps1 script onto your VM.  If your VM has network, then download the files and put them in the same directory.  If your VM does not have network, mount the scripts.iso as a CD-ROM to your VM.
+To run the 7lbd_win_setup.ps1 script, first copy the 7lbd_win_setup.ps1 script and the win_userconfig.ps1 script onto your VM.  If your VM has network, then download the files and put them in the same directory, then run the setup script.  If your VM does not have network, mount the provided scripts.iso as a CD-ROM to your VM.
 
-Windows treats PowerShell scripts very different than Linux treats Bash scripts.  Windows will not let users run whatever code they want, even if they have file and execute permissions.  PowerShell execution has to be granted before scripts can be run.  Run Powershell as Administrator, and then issue the following command:
+Windows treats PowerShell scripts very different than Linux treats Bash scripts.  Windows will not let users run whatever code they want, even if they have read and execute permissions.  PowerShell execution has to be granted before scripts can be run.  Run Powershell as Administrator, and then issue the following command:
 
 ```PowerShell
 Set-ExecutionPolicy Bypass -Scope Process -Force
