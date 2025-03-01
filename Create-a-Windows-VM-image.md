@@ -53,7 +53,7 @@ Next we will install the Virtio Drivers on your VM.  Windows will run under qemu
 * See this page for additional instructions, links, etc. [[https://pve.proxmox.com/wiki/Windows_VirtIO_Drivers]]
 
 
-### Adding startup scripts to the Windows VM to change password when the machine boots
+### Adding OOD integration startup script to the Windows VM to change password at boot
 The 7lbd_win_setup.ps1 script is used to make most of the customizations needed to make a Windows VM work with 7lbd.  It:
 1. Creates necessary folder structure
 2. Copies win_userconfig.ps1 to the correct location
