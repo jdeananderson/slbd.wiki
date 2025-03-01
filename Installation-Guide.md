@@ -1,5 +1,5 @@
 # Installation Guide
-7lbd has a large number of moving parts.  This installation guide will help break down the process.  The process is broken down into xxx sections:
+7lbd has a large number of moving parts.  This installation guide will help break down the process.  
 
 [[Getting Started|Getting Started]]
 Build a Windows VM and get it running on on a cluster node
