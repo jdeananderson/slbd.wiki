@@ -21,7 +21,9 @@
 - Threat model
 
 ## Authentication
-There are 3 different connectors, and each of them have separate security measures associated with each connector.  None of the internal services like smbd, RDP, guacd, etc are directly exposed on the cluster's network.  All job processes can only talk in the job's network namespace, and require talking through a connector in order to communicate with the outside world.  
+There are 3 different connectors, Guacamole, noVNC and TLS Proxy, and each of them have separate security measures associated with each individual connector.  None of the internal services like smbd, RDP, guacd, etc are directly exposed on the cluster's network.  All job processes can only talk in the job's network namespace, and require talking through a connector in order to communicate with the outside world.  
+
+
 
 ## Authorization
 - Role-based access control
