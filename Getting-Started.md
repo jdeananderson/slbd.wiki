@@ -19,7 +19,7 @@ These prerequisites are only for the "getting started" portion of the install wh
 ### On OnDemand server(s)
 - Reverse proxy enabled to test connections to guacamole server running on cluster node
 
-## Step 1:   Get a bare bones Windows VM running on a compute node
+## Step 1:   Build a Windows VM and get it to run on a compute node
 - This is probably the most painful part of the install, getting a Windows VM running on a cluster node.
 - [[Create a Windows VM|Create-a-Windows-VM-Image]] with at least the minimum requirements.  As explained in the [[instructions|Create-a-windows-VM-Image]], you most likely will not be able to create this VM on a cluster node.  It will need to be created elsewhere, and then copied to cluster storage.
 - Make a working copy of the new Windows VM to play with on the cluster.  This copy is just in case something gets corrupted so you don't have to start over installing Windows again.  Make sure to shut down the VM gracefully if at all possible.  Killing the process of a read-write VM can cause the OS to have issues at next boot.
