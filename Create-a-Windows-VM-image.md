@@ -55,12 +55,12 @@ Next we will install the Virtio Drivers on your VM.  Windows will run under qemu
 
 ### Make customizations for changing passwords when the machine boots
 The 7lbd_win_setup.ps1 script is used to make most of the customizations needed to make a Windows VM work with 7lbd.  It:
-# 1. Creates necessary folder structure
-# 2. Copies win_userconfig.ps1 to the correct location
-# 3. Sets proper permissions on the script
-# 4. Enables Remote Desktop and adds specified user to the Remote Desktop Users group
-# 5. Creates a scheduled task to run the user configuration script at startup
-# 6. Verifies all actions were completed successfully
+1. Creates necessary folder structure
+2. Copies win_userconfig.ps1 to the correct location
+3. Sets proper permissions on the script
+4. Enables Remote Desktop and adds specified user to the Remote Desktop Users group
+5. Creates a scheduled task to run the user configuration script at startup
+6. Verifies all actions were completed successfully
 
 The win_userconfig.ps1 PowerShell script will be configured by the 7lbd_win_setup.ps1 script to run at VM boot and update the password to the temporary password provided by Open OnDemand.
 
