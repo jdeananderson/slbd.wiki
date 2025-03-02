@@ -10,5 +10,7 @@ Install, configure, and test the ISO NETNS plugin to create a network namespace 
 
 [[Install the 7lbd Open OnDemand application| 7lbd OOD Install]]
 
+[[Run test jobs|Run test jobs]]
+
 [[Configure Samba on the VM|Configure Samba on the VM]]
 
