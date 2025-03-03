@@ -16,9 +16,7 @@
 - Access into the network namespace is provided only for an incoming guacamole connection, or from an RDP client accessed through the [[ custom proxy|OOD Proxy]]. .
 
 ## Getting started
-The [[getting started guide|Getting Started]] walks a systems administrator though the first few steps of the installation process to allow a preview into the technology without committing to a full installation.  It allows a simplified technology preview to see if the performance and features of the system match expectations before spending the time to complete the necessary security and Open OnDemand integration tasks.
-It builds and compiles the code and allows it to be run interactively outside of an Open OnDemand Slurm job.  The getting started preview only focuses on getting a Windows VM running on a cluster node and accessing it through a guacamole web session.  It does not include any of the security features that come with a network namespace, or accessing the VM through the [[custom proxy| OOD Proxy]].
-
+The [[getting started guide|Getting Started]] is a a commentary by the author about the install process to give you an idea of what to expect to get 7lbd running without having to read through the [Installation Guide|Installation-Guide].  The installation process has many steps, and this guide will give a 10,000 ft view of what to expect.
 
 ## License Information
 [Include license text or link]
