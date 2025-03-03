@@ -1,6 +1,6 @@
 
 
-# Comparison of Windows VM Deployment in HPC: 7lbd vs. Traditional Infrastructure
+# Comparison of Windows RDP Desktop deployment HPC: 7lbd vs. Traditional Infrastructure
 
 ## Overview
 
