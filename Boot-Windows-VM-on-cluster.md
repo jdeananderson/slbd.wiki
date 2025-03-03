@@ -2,6 +2,8 @@
 
 [[Previous installation step: Create a windows VM Image|Create-a-Windows-VM-Image]]
 
+[[Next installation step: Build and test Guacamole|Build-and-test-guacamole]]
+
 # Boot Windows VM on cluster
 - Copy your newly created Windows VM to cluster storage.  For now, this can be anywhere for testing; home space, group space, apps, etc.
 - Make a working copy of the new Windows VM to play with on the cluster.  This copy is just in case something gets corrupted so you don't have to start over installing Windows again.  Make sure to shut down the read-write VM gracefully if at all possible.  Killing the process of a read-write VM can cause the OS to have issues at next boot.
