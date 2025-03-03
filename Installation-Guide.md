@@ -30,6 +30,8 @@ Install, configure, and test the [[ISO NETNS plugin|ISO NETNS plugin]] to create
 ## Windows customizations
 ### Configure Samba
 [[Configure Samba on the VM|Configure Samba on the VM]]
+### Windows licensing
+### Software installation
 
 ## TLS Proxy
 ### Install the TLS Proxy server
