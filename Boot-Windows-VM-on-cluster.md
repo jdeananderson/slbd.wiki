@@ -1,8 +1,8 @@
-[[Installation Guilde|Installation-Guide]]
+[[Installation Guide|Installation-Guide]]
 
 [[Previous installation step: Create a windows VM Image|Create-a-Windows-VM-Image]]
 
-
+# Boot Windows VM on cluster
 - Make a working copy of the new Windows VM to play with on the cluster.  This copy is just in case something gets corrupted so you don't have to start over installing Windows again.  Make sure to shut down the read-write VM gracefully if at all possible.  Killing the process of a read-write VM can cause the OS to have issues at next boot.
 - In the 7lbd_getting_started directory of the downloaded code, edit the vm_test.sh script.  The purpose of this step is just to verify that your Windows VM will boot successfully on your cluster.  It may take some tweaking to get it to work.  Realize that the noVNC connection here is not encrypted.  This is a quick, temporary situation just to verify that the VM is booting.  There are two options here for connecting to the VNC console of the Windows VM, either using Open OnDemand's noVNC client, or vncviewer run on the cluster node.
 
