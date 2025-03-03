@@ -2,8 +2,6 @@
 
 ## Available Connection Methods
 ---
-There are over a dozen possible connection methods, but only 3 have been implemented for use at BYU.  Others have been tested to work, but have not been refined or tested extensively.  The following 3 connectors are used in production.
-
 ### 1. Guacamole-Based Web RDP (Browser-Based RDP)
 **Description:**  
 This solution provides a browser-based RDP (Remote Desktop Protocol) connection to Windows-based VMs. Users simply open their browser, click on the Open OnDemand job card, and view the Windows desktop—no additional software is required on their local machine. While it leverages Apache Guacamole’s underlying code, this is not a full Guacamole installation. Instead, a custom, streamlined server-side application is built and installed for this specific environment.
