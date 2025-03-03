@@ -1,4 +1,16 @@
 7lbd has a large number of moving parts.  This installation guide will help break down the process. 
+## Prerequisites
+These prerequisites are only for the "getting started" portion of the install which does not include integration with Slurm, Samba, Open OnDemand, the [[custom proxy| OOD Proxy]] or the security of a network namespace.  
+
+### On cluster node(s)
+- Virtualization must be enabled
+- qemu-kvm
+- container support (apptainer or similar)
+- node.js
+
+### On OnDemand server(s)
+- Reverse proxy enabled to test connections to guacamole server running on cluster node
+
 [[Getting Started|Getting Started]]
 ## Build a VM and get it running and tested
 The following instructions will assist with building a VM and get it running on your cluster.  In these initial steps, we are not using Slurm to run jobs, and we are not going to be overly concerned about the security of the setup.  We are first making sure things are installed and running properly before adding layers of security.
