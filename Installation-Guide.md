@@ -1,7 +1,6 @@
 7lbd has a large number of moving parts.  This installation guide will help break down the process. See the [[prerequisite list|Prerequisites]] for prerequisites for each section of the install.
 
 
-[[Getting Started|Getting Started]]
 ## Build and test a Windows VM
 The following instructions will assist with building a VM and get it running on your cluster.  In these initial steps will not use Slurm to run jobs. We are also not going to be overly concerned about the security of the setup.  We are first making sure things are installed and running properly before adding very strict layers of security.
 The following apply to this initial proof of concept build:
