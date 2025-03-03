@@ -2,10 +2,10 @@
 Getting 7lbd installed and configured might have a relatively long [[installation process|Installation-Guide]], but it is significantly less work to install and maintain than an entire separate Windows infrastructure.  There are just so many advantages of running 7lbd over running a complete separate traditional Windows network for HPC.
 
 ## Major Installation steps
-### Getting a VM working
+### Getting a VM working on your cluster
 The first section of the installation guide "Build and test a Windows VM" has the goal of creating a VM, and just getting it to run on your cluster.  First we connect to the console of the VM using noVNC to make sure that the VM will actually boot.  After that, we build and configure the custom Guacamole Lite client, and connect to the VM running on your cluster with Guacamole.  The custom Guacamole Lite client and server allow connections to the VM from a web page using the native Windows RDP protocol.  All of the above steps are done by either following instructions from the Wiki, or by using scripts provided with the 7lbd project to speed up the process.  All of the above steps are done interactively and do not involve running any jobs on the cluster.  Up to this point, we are not overly concerned about Windows security, mostly getting things to run.
 
-### Running VMs in OOD jobs and adding security
+### Running VMs in Open OnDemand jobs and adding security
 The next section of the installation guide "Get Windows jobs running in Open OnDemand" is where we start running these VMs as Open OnDemand jobs in Slurm and will start adding security.  We will configure the 7lbd jobs to run in a network namespace using the ISO NETNS Spank plugin.  We will also install the 7lbd app in Open OnDemand and start running test jobs.
 
 ### User file access
