@@ -1,23 +1,4 @@
-It is highly recommended to use this guide to get 7lbd up and running. There are many pieces to this system, and it is best to work on it one layer at a time.  This guide provides instructions to build a quick, insecure, proof of concept implementation of 7lbd that will get a Windows VM running on a cluster node, and connect to it in a webpage through Apache Guacamole.  Security and additional functionality will be added throughout the process.
 
-The following apply to this initial proof of concept build:
-- There will be no network namespace
-- The Windows VM will be on your local network
-- The Windows VM will use whatever accounts and passwords created when building the VM
-- The guacd container will also be accessible on your network
-- Samba will not be available
-
-## Prerequisites
-These prerequisites are only for the "getting started" portion of the install which does not include integration with Slurm, Samba, Open OnDemand, the [[custom proxy| OOD Proxy]] or the security of a network namespace.  
-
-### On cluster node(s)
-- Virtualization must be enabled
-- qemu-kvm
-- container support (apptainer or similar)
-- node.js
-
-### On OnDemand server(s)
-- Reverse proxy enabled to test connections to guacamole server running on cluster node
 
 ## Step 1:   Build a Windows VM and get it to run on a compute node
 This is probably the most time consuming part of the install, getting a Windows VM built and running on a cluster node.
