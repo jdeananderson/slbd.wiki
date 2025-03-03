@@ -8,7 +8,7 @@ Providing end users RDP access to Microsoft Windows in a high-performance comput
 
 ## Comparative Analysis
 
-Below is a summary table that highlights the key differences between 7lbd and traditional infrastructure:
+Below is a summary table that highlights the key differences between 7lbd and traditional RDP infrastructure:
 
 | **Aspect**             | **7lbd (HPC-based Windows VMs)**                                                     | **Traditional Windows Infrastructure**                                              |
 |------------------------|----------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------|
