@@ -4,7 +4,7 @@
 
 7lbd has a large number of moving parts.  This installation guide will help break down the process.  
 ### Build a Windows VM
-Instructions to [[build a Windows VM|Windows-VM-image]] with all of the necessary drivers and OOD integration.  This most likely cannot be done on your cluster.
+Instructions to [[build a Windows VM|Create-a-Windows-VM-image]] with all of the necessary drivers and OOD integration.  This most likely cannot be done on your cluster.
 ### Run a Windows VM on your cluster
 Customize a pre-made script to [[get a Windows VM to boot on your cluster|Boot Windows VM on cluster]].  This will not be in a Slurm job yet.
 ### Build and test Guacamole
