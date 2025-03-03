@@ -3,7 +3,7 @@
 [[Getting Started|Getting Started]]
 
 7lbd has a large number of moving parts.  This installation guide will help break down the process.  
-[[Build a Windows VM| Windows VM]]
+### [[Build a Windows VM| Windows VM]]
 - Build a Windows VM with all of the necessary drivers and OOD integration.  This most likely cannot be done on your cluster.
 [[Run a Windows VM on your cluster| Run a Windows VM on your cluster]]
 - Get a Windows VM to boot on your cluster.  This will not be in a Slurm job yet.
