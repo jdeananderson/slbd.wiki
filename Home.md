@@ -16,7 +16,7 @@
 - Access into the network namespace is provided only for an incoming guacamole connection, or from an RDP client accessed through the [[ custom proxy|OOD Proxy]]. .
 
 ## Getting started
-The [[getting started guide|Getting Started]] is a a commentary by the author about the install process to give you an idea of what to expect to get 7lbd running without having to read through the [[Installation Guide|Installation-Guide]].  The installation process has many steps, and this guide will give a 10,000 ft view of what to expect.
+The [[getting started guide|Getting Started]] is a high-level summary about the install process to give you an idea of what to expect to get 7lbd running without having to read through the [[Installation Guide|Installation-Guide]].  The installation process has many steps, and this guide will give a 10,000 ft view of what to expect.
 
 ## License Information
 [Include license text or link]
