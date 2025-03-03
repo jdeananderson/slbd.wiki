@@ -34,6 +34,6 @@ Install, configure, and test the [[ISO NETNS plugin|ISO NETNS plugin]] to create
 ### Software installation
 
 ## TLS Proxy
-### Install the TLS Proxy server
-### Configure the TLS Proxy client
+### Install the TLS Proxy
+### Enable TLS Proxy support in 7lbd
 
