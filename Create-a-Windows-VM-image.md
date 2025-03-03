@@ -1,3 +1,7 @@
+[[Installation Guide|Installation-Guide]]
+
+[[Next installation step: Boot Windows VM on cluster|Boot-Windows-VM-on-cluster]]
+
 Creating a Windows VM is much easier built through virt-manager on a desktop machine compared to using command-line tools on a cluster node.  Additionally, the Windows 11 installer is VERY picky about the environment it will allow Windows to be installed on. It looks at the processors, secure boot environment, and a long list of other requirements that can be difficult to satisfy on a Linux server host. It is MUCH simpler, to create a Windows VM somewhere else and just copy the qcow2 file over and run it from there. Windows only checks for the picky environment upon install, not at boot.  
 
 ### Initial install
