@@ -12,12 +12,12 @@ Below is a summary table that highlights the key differences between 7lbd and tr
 
 | **Aspect**             | **7lbd (HPC-based Windows VMs)**                                                     | **Traditional Windows Infrastructure**                                              |
 |------------------------|----------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------|
-| **VM Deployment**      | Dynamic deployment via QEMU-KVM on any cluster node; VM changes are temporary and discarded at job end | Deployed on physical Windows Servers where users connect via RDP sessions on large servers |
-| **OS & Licensing**     | Uses Windows 11 licenses (one seat per VM), lowering licensing costs                     | Relies on Windows Server OS with higher licensing costs and more complex licensing structures  |
+| **Resource Management**      | Dynamic VM deployment via QEMU-KVM on any cluster node; VM resources reserved by Slurm | Deployed on large physical Windows Servers where users connect via RDP and share resources |
+| **OS & Licensing**     | Uses Windows 11 licenses (one seat per running VM)                     | Relies on Windows Server OS licensing.  All cores on server must be licensed.  |
 | **User Account Model** | Shared generic Windows account; password changed dynamically via Open OnDemand; one user per VM | Individual Windows accounts managed via Active Directory                                |
 | **Administrative Overhead** | Low – No need for per-user management or Active Directory; simplified maintenance through periodic updates | High – Involves maintaining multiple user accounts and centralized management tools     |
-| **File Access**        | Integrated wide-open Samba server provides access to job owner’s files in the job namespace | Standard network file sharing requiring explicit configuration and user permissions     |
-| **Flexibility & Scalability** | Highly flexible; deploys on available nodes without dedicated hardware provisioning | Less flexible; dependent on physical servers and static configuration          |
+| **File Access**        | Integrated Samba server runs as part of OOD job | Standard network file sharing requiring user accounts and Active Directory     |
+| **Flexibility & Scalability** | Highly flexible; deploys on any available nodes or cores without dedicated hardware provisioning | Less flexible; dependent on physical servers and static configuration          |
 
 
 
