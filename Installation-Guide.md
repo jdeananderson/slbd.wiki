@@ -1,15 +1,5 @@
-7lbd has a large number of moving parts.  This installation guide will help break down the process. 
-## Prerequisites
-These prerequisites are only for the "getting started" portion of the install which does not include integration with Slurm, Samba, Open OnDemand, the [[custom proxy| OOD Proxy]] or the security of a network namespace.  
+7lbd has a large number of moving parts.  This installation guide will help break down the process. See the [[prerequisite list|Prerequisites]].
 
-### On cluster node(s)
-- Virtualization must be enabled
-- qemu-kvm
-- container support (apptainer or similar)
-- node.js
-
-### On OnDemand server(s)
-- Reverse proxy enabled to test connections to guacamole server running on cluster node
 
 [[Getting Started|Getting Started]]
 ## Build a VM and get it running and tested
