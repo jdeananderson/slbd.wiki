@@ -1,4 +1,5 @@
-[[Installation Guild|Installation-Guide]]
+[[Installation Guilde|Installation-Guide]]
+
 [[Previous installation step: Create a windows VM Image|Create-a-Windows-VM-Image]]
 
 
