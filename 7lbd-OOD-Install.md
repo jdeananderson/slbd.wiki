@@ -1,4 +1,4 @@
-The 7lbd_ood folder contains the Open OnDemand code that will need to be copied to your web server.  The code will need to be altered for your HPC center.  The config.sh that was used for the test-suite is just for the test-suite.  All of that information will need to be altered in the OnDemand code like other Open OnDemand applications.
+The 7lbd_ood folder contains the Open OnDemand code that will need to be copied to your web server.  The code will need to be altered for your HPC center.  The config.sh that was used for testing earlier with the test-suite is just for the test-suite.  All of that information will need to be altered in the OnDemand code like other Open OnDemand applications.
 
 ### submit.yml.erb
 - We found that these jobs for light MS Office work ran well with 8 cores and about 12G of RAM.  The VMs themselves were run with 8G of RAM and 5 cores.  The overhead there is for the guacd container, guacd connector and the Samba server.  In our experience, with less resources, login times are much longer and the GUI can be sluggish.
