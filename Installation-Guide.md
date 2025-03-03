@@ -1,4 +1,3 @@
-# Installation Guide
 7lbd has a large number of moving parts.  This installation guide will help break down the process. 
 [[Getting Started|Getting Started]]
 ## Build a VM and get it running and tested
