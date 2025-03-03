@@ -1,4 +1,4 @@
-7lbd has a large number of moving parts.  This installation guide will help break down the process. See the [[prerequisite list|Prerequisites]].
+7lbd has a large number of moving parts.  This installation guide will help break down the process. See the [[prerequisite list|Prerequisites]] for prerequisites for each section of the install.
 
 
 [[Getting Started|Getting Started]]
