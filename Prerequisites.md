@@ -16,4 +16,6 @@ These prerequisites relate to the initial portion of the installation process.  
 - Slurm scheduler
 - Ability to install Slurm spank plugins
 
+## Windows Customizations
+
 ## TLS Proxy
