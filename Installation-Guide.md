@@ -17,7 +17,7 @@ Customize a pre-made script to [[get a Windows VM to boot on your cluster|Boot W
 ### Build and test Guacamole
 Use pre-made scripts to [[build the Guacamole client and server code | Build and test Guacamole]] and test for RDP connectivity to VM.  This will also not be in a Slurm job.
 
-## Get Windows running in OOD with Slurm
+## Get Windows jobs running in Open OnDemand
 ### Install ISO NETNS Spank Plugin
 Install, configure, and test the [[ISO NETNS plugin|ISO NETNS plugin]] to create a network namespace for Slurm jobs.
 
