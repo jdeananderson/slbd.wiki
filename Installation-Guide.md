@@ -31,3 +31,7 @@ Install, configure, and test the [[ISO NETNS plugin|ISO NETNS plugin]] to create
 ### Configure Samba
 [[Configure Samba on the VM|Configure Samba on the VM]]
 
+## TLS Proxy
+### Install the TLS Proxy server
+### Configure the TLS Proxy client
+
