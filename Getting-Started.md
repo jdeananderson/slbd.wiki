@@ -9,4 +9,7 @@ The first section of the installation guide "Build and test a Windows VM" has th
 The next section of the installation guide "Get Windows jobs running in Open OnDemand" is where we start running these VMs as Open OnDemand jobs in Slurm and will start adding security.  We will configure the 7lbd jobs to run in a network namespace using the ISO NETNS Spank plugin.  We will also install the 7lbd app in Open OnDemand and start running test jobs.
 
 ### User file access
-Finally, we will configure Samba for access to user files.
+Next, we will configure Samba for access to user files.
+
+### TLS Proxy
+If your users want to access Windows destkops of Open Ondemand jobs directly from a native RDP client like Remmina, FreeRDP or MSTSC, this is possible using BYU's TLS Proxy for Open OnDemand.  This requires a custom server, as well as a Slurm Spank plugin and code run as part of the OnDemand job to make this happen securely.  
