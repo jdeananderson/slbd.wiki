@@ -1,3 +1,3 @@
-*[Home](Home)
-*[Getting Started](Getting Started)
-*[Installation Instructions](Installation Instructions)
+* [Home](Home)
+* [Getting Started](Getting-Started)
+* [Installation Guide](Installation-Guide)
