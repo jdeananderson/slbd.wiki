@@ -2,8 +2,8 @@
 
 
 [[Getting Started|Getting Started]]
-## Build a VM and get it running and tested
-The following instructions will assist with building a VM and get it running on your cluster.  In these initial steps, we are not using Slurm to run jobs, and we are not going to be overly concerned about the security of the setup.  We are first making sure things are installed and running properly before adding layers of security.
+## Build and test a Windows VM
+The following instructions will assist with building a VM and get it running on your cluster.  In these initial steps will not use Slurm to run jobs. We are also not going to be overly concerned about the security of the setup.  We are first making sure things are installed and running properly before adding very strict layers of security.
 The following apply to this initial proof of concept build:
 - There will be no network namespace
 - The Windows VM will be on your local network
