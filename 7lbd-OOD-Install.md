@@ -50,25 +50,12 @@ When in production, you will need the -smbios line to insert the username and pa
 
 ### samba_start.sh
 - You will need to update the generated samba config inside the script to match your own desired share names and folders.  The permissions and other configuration information should not be affected.  See the article on [[user file access|user file access]] for more information.
+
+The following is an example samba share as seen in samba_start.sh.  In this case, we are creating a share for the user's home space.  Note that we are allowing full guest access.  This is so the user1 user on the Windows VM can access the samba share without any authentication.  Why is no authentication okay in this situation? As discussed in the [user file access|User-file-access]] article, only processes inside the job running in the network namespace can access this smbd server.
+
 ```
 [home]
    path = /home/$SLURM_JOB_USER
-   read only = no
-   guest ok = yes
-   guest only = yes
-   create mask = 0777
-   directory mask = 0777
-
-[groups]
-   path = /home/$SLURM_JOB_USER/groups
-   read only = no
-   guest ok = yes
-   guest only = yes
-   create mask = 0777
-   directory mask = 0777
-
-[nobackup]
-   path = /home/$SLURM_JOB_USER/nobackup
    read only = no
    guest ok = yes
    guest only = yes
