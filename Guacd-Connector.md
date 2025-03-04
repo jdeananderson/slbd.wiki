@@ -5,7 +5,7 @@
 
 ## Overview
 
-This documentation describes the Guacamole connector implementation for the 7lbd project. The 7lbd project offers three different connector options for accessing Windows virtual desktops, with the Guacamole connector being one of these three available methods.
+This article describes the Guacamole connector implementation for the 7lbd project. The 7lbd project offers three different connector options for accessing Windows virtual desktops, with the Guacamole connector being one of these three available methods.
 
 The Guacamole connector provides browser-based access to Windows virtual desktops in a high-performance computing environment. It leverages Open OnDemand for web access, Apache Guacamole for remote desktop protocol translation, and a secure network namespace architecture to isolate virtual machines.
 
