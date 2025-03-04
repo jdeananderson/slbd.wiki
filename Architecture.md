@@ -8,7 +8,7 @@ Before the network namespace is created for a job, the ISO NETNS Spank plugin op
 
 [[Guacd-Connector|Guacd-Connector]] Web-based RDP
 
-[[VNC-Connector|VNC-Connector]] VM console access for administrators
+[[VNC Console Connector|VNC-Console-Connector]] VM console access for administrators
 
 [[TLS-Proxy-Connector|TLS-Proxy-Connector]] Direct access from a RDP client
 
