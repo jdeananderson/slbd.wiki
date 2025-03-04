@@ -22,7 +22,7 @@ Before the network namespace is created for a job, the ISO NETNS Spank plugin op
 
 ## File access
 
-[[User-File-Access|User-File-Access]]
+[[User File Access|User-File-Access]]
 
 
 ## VM management
