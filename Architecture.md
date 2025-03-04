@@ -3,3 +3,5 @@
 [[Guacd-Connector-Architecture|Guacd-Connector-Architecture]]
 
 [[qemu-overlay-file|qemu-overlay-file]]
+
+[[Windows-Authentication|Windows-Authentication]]
