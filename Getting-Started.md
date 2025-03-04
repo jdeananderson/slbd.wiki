@@ -2,7 +2,7 @@
 Getting 7lbd installed and configured might have a relatively long [[installation process|Installation-Guide]], but it is [[significantly less work to install and maintain than an entire separate Windows infrastructure|Comparing 7lbd with traditional Windows infrastructure]].  There are just so many advantages of running 7lbd over running a complete separate traditional Windows network for HPC.
 
 ## Major Installation steps
-### Figure out Windows licensing
+### Windows licensing
 Microsoft licensing is a highly complex topic.  It sometimes can take weeks or even months to get Microsoft licensing questions answered from your institution, from a reseller or from Microsoft.  We HIGHLY recommend starting the licensing conversation very early in the installation process, possibly even before starting the software installation process.  You are looking to license Windows 11 VMs that will be used by only one user and that are running on a non-licensed Linux host.  This can absolutely be done, and does not require any Microsoft Server licenses, or licensing cores.  These Windows 11 licenses may not be part of your regular campus agreement, and may need to be purchased separately to augment what you already have.  There are typically options that are per VM or per named user per year.  
 
 ### Getting a VM working on your cluster
