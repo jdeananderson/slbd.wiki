@@ -10,7 +10,7 @@ This won't look exceptionally great to our users, so let's edit the c:\windows\s
 169.254.100.2  orc
 ```
 
-Now our shares are accessible at the path \\orc\sharename instead of \\169.254.100.2\sharename
+Now our shares are accessible at the path \\\orc\sharename instead of \\\169.254.100.2\sharename
 
 Now as user1, in the File browser, right click on "This PC" and select "Map Network Drive".  Select a drive letter, fill in the path to your samba share (\\orc\sharename) and be sure to select "Reconnect at sign-in".  So for instance, if we set the h: drive to be \\orc\home, and in our samba config in OOD we set the "home" share to be \home\$USER, then the h: will be every user's own home folder on the Linux host, but inside the VM.  Repeat this process for as many shares as you need to set up.
 
