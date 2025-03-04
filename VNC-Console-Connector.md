@@ -1,4 +1,4 @@
-VNC provides alternate remote desktop access to Windows instances through 7lbd but has notable performance limitations:
+The VNC Console Connector provides alternate remote desktop access to Windows instances through 7lbd but has notable performance limitations:
 - Significant mouse lag and poor overall performance 
 - Guacamole is the recommended browser connection method
 - VNC console (via websockify) is provided only for administrators to troubleshoot VM boot issues
