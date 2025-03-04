@@ -34,4 +34,4 @@ echo "Starting VM..."
     -usb -device usb-tablet
 ```
 
-Note there are a few differences here.  The line where the overlay image is now commented out because it is no longer necessary.  The line where we normally would mount the overlay file has now been replaced with a read-write qcow2 file in my home directory, and I also mounted a CDROM so I could add a new driver.
+Note there are a few differences here from the production code for regular users.  The line where the overlay image is now commented out because it is no longer necessary.  The line where we normally would mount the overlay file has now been replaced with a read-write qcow2 file in my home directory, and I also mounted a CDROM so I could install software.  The VM will still be running in a network namespace and will still have access to samba shares for copying files, scripts, etc.
