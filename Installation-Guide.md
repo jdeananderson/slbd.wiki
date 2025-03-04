@@ -37,7 +37,7 @@ Install, configure, and test the [[ISO NETNS plugin|ISO NETNS plugin]] to create
 
 
 ## Windows customizations
-These next steps will all be changes that will need to be permanent changes made to the Windows VM that you built previously.  Launch the VM read-write inside a network namespace to make these changes.
+These next steps will all be changes that will need to be made permanent to the Windows VM that you built previously.  Launch the VM read-write inside a network namespace to make these changes.  This may be done by creating a copy of the 7lbd_ood code in your own sandbox and launching the VM read-write, just for maintenance.
 ### Network drives
 [[Configure network drives on the VM|Configure network drives on the VM]]
 ### Windows licensing
