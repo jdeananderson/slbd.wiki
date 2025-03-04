@@ -1,7 +1,4 @@
-The VNC Console Connector provides alternate remote desktop access to Windows instances through 7lbd but has notable performance limitations:
-- Significant mouse lag and poor overall performance 
-- Guacamole is the recommended browser connection method
-- VNC console (via websockify) is provided only for administrators to troubleshoot VM boot issues
+The VNC Console Connector provides direct access to the qemu console.  This is very useful to diagnose boot issues.  Unfortunately, accessing Microsoft Windows through the qemu console has significant lag and poor overall performance
 
 ## Configuration
 
