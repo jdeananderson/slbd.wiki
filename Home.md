@@ -4,7 +4,7 @@
 **7lbd** ("Seven Layer Bean Dip") allows users to launch and access a Microsoft Windows Desktop via [Open OnDemand](https://openondemand.org/) without requiring any additional Windows infrastructure. It treats Microsoft Windows as "just another Open OnDemand application," similar to JupyterLab, MATLAB, or VSCode, and provides users with access to their files in a secure and isolated environment.
 
 ## Features
-- Run Windows VMs on cluster nodes and make interactive sessions available through Open OnDemand.
+- Run Windows 11 VMs on cluster nodes and make interactive sessions available through Open OnDemand.
 - Utilizes [[3 different optional methods to deliver a desktop| Connecting to a VM in a Network Namespace with 7lbd]]; web-based RDP for speed and convenience, web-based VNC console access intended for systems administrators, and direct RDP access through standard clients through a [[custom proxy| OOD Proxy]] for maximum performance and utility.
 - The Windows VM, desktop visualization processes, and the integrated samba server all run in a network namespace, limiting job network traffic to job processes only.  
 - User files on the host node are available through an integrated samba server.
