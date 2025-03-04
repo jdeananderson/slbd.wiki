@@ -1,4 +1,4 @@
-7lbd has a large number of moving parts.  This installation guide will help break down the process. See the [[prerequisite list|Prerequisites]] for prerequisites for each section of the install.
+7lbd has a large number of moving parts.  This installation guide will help break down this process. See the [[prerequisite list|Prerequisites]] for prerequisites for each section of the install.
 
 
 ## Build and test a Windows VM
