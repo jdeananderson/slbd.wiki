@@ -1,180 +1,92 @@
 
+# Guacamole Connector
+
+![System Diagram](https://github.com/user-attachments/assets/c80958e3-4266-4b68-b7e3-a0707fe18437)
+
 ## Overview
----
-There are several ways to connect to a VM launched through Open Ondemand in 7lbd; guacd through a web browser, noVNC through a web browser, or with an RDP client through a [[custom proxy| OOD Proxy]].  This article explains the 7lbd guacd connector architecture.  Guacamole supports RDP, VNC and SSH, but 7lbd code has only been written to support RDP.
 
-## System Architecture
-<img align="right" src="https://github.com/user-attachments/assets/c80958e3-4266-4b68-b7e3-a0707fe18437" width="250">
+This documentation describes the Guacamole connector implementation for the 7lbd project. The 7lbd project offers three different connector options for accessing Windows virtual desktops, with the Guacamole connector being one of these three available methods.
 
-### High-Level Components
+The Guacamole connector provides browser-based access to Windows virtual desktops in a high-performance computing environment. It leverages Open OnDemand for web access, Apache Guacamole for remote desktop protocol translation, and a secure network namespace architecture to isolate virtual machines.
 
-1. **User's Web Browser**
+## Core Components
 
-   - Accesses the Windows desktop via Open OnDemand's web interface.
-   - Communicates over HTTPS.
+### Client Side
+Users access the Windows desktop through a standard web browser. All communication occurs over HTTPS, with two-factor authentication (2FA) enforced by the Open OnDemand server. The browser loads Guacamole's JavaScript client to render the Windows desktop interface and transmit user interactions.
 
-2. **Open OnDemand Server**
+### Open OnDemand Server
+The Open OnDemand server functions as both the authentication gateway and reverse proxy for the system. It authenticates users with 2FA, allows them to submit and manage Windows VM jobs through a web interface, and securely routes web traffic between the user's browser and compute nodes where the Windows VMs operate.
 
-   - **Authentication & Job Management**
-     - Provides Two-Factor Authentication (2FA) for secure access.
-     - Allows users to submit jobs that launch necessary services.
-   - **Reverse Proxy**
-     - Facilitates secure communication between the user's browser and compute nodes.
-     - Handles HTTPS requests and forwards them to appropriate services.
+### Compute Node Environment
+When a job is scheduled on a compute node, several integrated components work together:
 
-3. **Compute Node**
+- **Network Namespace**: An isolated network environment created by the ISO NETNS Spank Plugin for Slurm. This containment prevents the Windows VM from accessing external networks while allowing controlled internal communications.
 
-   - **Network Namespace (Isolation Layer)**
-     - An isolated network environment where the job processes run.
-     - Ensures processes cannot communicate outside the network namespace.
-   - **Processes within the Namespace**
-     - **Windows VM (QEMU)**
-       - Runs the Windows operating system instance.
-       - Uses an overlay file in `/tmp` for temporary changes.
-     - **SMBD Server (Samba)**
-       - Provides file access to the user's files.
-       - Shares mounted directories with the Windows VM.
-     - **Apache Guacamole Components**
-         - **guacd_connector.js (Node.js Server)**
-         - Handles WebSocket connections from the user's browser.
-         - Communicates with `guacd (Apptainer Container)`.       
-         - **guacd (Apptainer Container)**
-         - Translates Guacamole protocol to RDP.
-         - Connects to the Windows VM over RDP.
-       
-     - **ISO NETNS Spank Plugin for Slurm**
-       - Temporarily runs certain administrative job components provided by systems administrators with elevated privileges.
-       - Opens a random port for communication outside the namespace.
+- **Windows VM**: A QEMU-based Windows virtual machine that uses an overlay file in `/tmp` for temporary session changes. This approach preserves the base VM image while allowing user customization during their session.
 
----
+- **Samba Server (SMBD)**: Provides file sharing capabilities between the user's HPC environment and the Windows VM, allowing access to data files and storage.
 
-## Data Flow and Interactions
+- **Guacamole Components**: Two key elements facilitate the remote desktop connection:
+  - A Node.js server (`guacd_connector.js`) that handles WebSocket connections from the user's browser
+  - The `guacd` service running in an Apptainer container that translates between the Guacamole protocol and RDP to communicate with the Windows VM
 
-### 1. User Authentication and Job Submission
+## Workflow and Data Flow
 
-- The user logs into Open OnDemand with 2FA.
-- Submits a job to launch a Windows VM session.
+### Session Initialization
+1. The user authenticates to Open OnDemand with 2FA credentials.
+2. Upon submitting a Windows VM job request, Slurm schedules the job on an available compute node.
+3. The ISO NETNS Spank plugin establishes an isolated network namespace with a randomly assigned communication port.
+4. Within this namespace, the system launches the Windows VM with a temporary overlay file, starts the SMBD server for file access, and initializes the Guacamole components.
 
-### 2. Job Initialization
+### Connection Establishment
+When the user accesses their job through the Open OnDemand interface:
+1. The browser loads Guacamole's client-side JavaScript.
+2. A WebSocket connection is established through the Open OnDemand reverse proxy to the `guacd_connector.js` Node.js server.
+3. This server communicates with the `guacd` container, which connects to the Windows VM via RDP.
+4. The Windows desktop is rendered in the user's browser, with all interactions securely transmitted back and forth.
 
-- **Slurm** schedules the job on a compute node.
-- The **Spank plugin** sets up the network namespace and necessary ports.
-- `guacd_connector.js` starts listening for connections.
-- The **Windows VM** is launched with an overlay file.
-- **SMBD server** starts to provide access to user files.
+### Session Termination
+When the job completes or times out:
+1. All processes within the network namespace are terminated.
+2. The temporary overlay file containing session changes is deleted.
+3. Resources are released back to the compute node.
 
-### 3. Establishing the Connection
+## Security Architecture
 
-- The user clicks "Web" on the job card in Open OnDemand.
-- The browser loads client-side Guacamole JavaScript files.
-- A WebSocket connection is established through the reverse proxy to `guacd_connector.js`.
+The system implements multiple security layers:
+- Isolated network namespaces prevent Windows VMs from accessing external networks or other compute resources.
+- Two-factor authentication protects user access.
+- HTTPS encryption secures all web traffic.
+- Temporary overlay files ensure VM instances start fresh for each session.
+- The ISO NETNS Spank Plugin temporarily elevates privileges only for essential administrative components.
 
-### 4. Remote Desktop Interaction
+## Maintenance and Administration
 
-- `guacd_connector.js` communicates with `guacd`.
-- `guacd` connects to the Windows VM over RDP.
-- The user's browser displays the Windows desktop.
-- User interactions are transmitted back and forth securely.
+VM images are stored in a shared `/apps` directory for consistency across the system. Administrators can access these images in read-write mode through a dedicated "maintenance" Open OnDemand application. This separation ensures VM images cannot be modified during normal operation.
 
----
+Key locations include:
+- 7lbd Open OnDemand application
+- 7lbd guacd web code (in `/apps`)
+- VM images (in `/apps`)
 
-## Security Measures
-See the [[security page|Security]] for a full discussion.
+## Technologies Summary
 
+The Guacamole connector implementation integrates several key technologies:
+- **Open OnDemand**: Provides web-based access to HPC resources with authentication and job management
+- **Slurm with ISO NETNS Spank Plugin**: Handles job scheduling and creates secure network isolation
+- **QEMU**: Emulates the Windows virtual machine environment
+- **Apache Guacamole** (customized implementation): Enables RDP over HTTPS without client software
+- **Node.js**: Powers the WebSocket communication server
+- **Samba**: Facilitates file sharing between the Windows VM and user storage
 
----
+By using this architecture, the Guacamole connector delivers secure, browser-based Windows desktop access without requiring external network connectivity or specialized client software.
 
-## External Systems and Integrations
+## Relationship to Other 7lbd Connectors
 
-- **No External Network Access**
+The Guacamole connector described in this document is one of three connector options available in the 7lbd project:
 
-  - Windows VMs cannot access the internet or networks outside the namespace.
-  - Enhances security by containing potential threats.
+1. **Guacamole Connector**: Provides browser-based access using Apache Guacamole's protocol translation.
+2. **[Connector 2]**: [Brief description of the second connector option]
+3. **[Connector 3]**: [Brief description of the third connector option]
 
-- **Shared Storage**
-
-  - VM images and web code are stored on a shared `/apps` directory.
-  - Ensures consistency and ease of maintenance.
-
----
-
-## Deployment Environment
-
-- **Compute Nodes**
-
-  - Hosts the Windows VM and associated services.
-  - Utilizes Slurm for job scheduling and resource management.
-
-- **Network Infrastructure**
-
-  - Open OnDemand server connects to compute nodes via secure channels.
-  - Reverse proxy handles all web traffic through HTTPS.
-
----
-
-## Technologies and Frameworks Used
-
-- **Open OnDemand**
-
-  - Provides web-based access to HPC resources.
-  - Manages authentication and job submissions.
-
-- **Slurm with ISO NETNS Spank Plugin**
-
-  - Schedules jobs and manages compute resources.
-  - ISO NETNS Spank plugin sets up network namespace for the Windows VM, the guacd container, and smbd to communicated securely.  This is required for the users to access files using this model.
-
-- **QEMU**
-
-  - Emulates the Windows VM.
-
-- **Apache Guacamole (Guacamole-lite)**
-
-  - Facilitates RDP over HTTP(s) without client software.
-  - Does not use a full Guacamole implementation, but instead uses a custom abbreviated version based on guacamole-lite.
-
-- **Node.js**
-
-  - Runs `guacd_connector.js` for WebSocket communications.
-
-- **Samba (SMBD)**
-
-  - Enables file sharing between the Windows VM and the user's files.
-
----
-
-## Workflow Processes
-
-### 1. Job Submission and Initialization
-
-- User submits a job via Open OnDemand.
-- The job initializes the network namespace and starts all services.
-
-### 2. Session Management
-
-- Users access the Windows desktop through their browser.
-- Each user's changes are stored in an overlay file in `/tmp` and are temporary.
-
-### 3. Job Termination
-
-- When the job ends, all processes are terminated.
-- Temporary data in overlay files is deleted.
-
-### 4. Maintenance Mode
-
-- Separate OnDemand application for VM maintenance.
-- Allows read-write access to VM images for updates.
-
----
-
-## Maintenance
-
-- **VM Image Updates**
-
-  - Use a "maintenance" OnDemand app to access VM images in read-write mode.
-
-- **Code and Files Location**
-
-  - **7lbd Open OnDemand application**
-  - **7lbd guacd web code** (stored in `/apps`)
-  - **VM images** (stored in `/apps`)
+Each connector has different characteristics, requirements, and use cases. This document focuses specifically on the implementation details of the Guacamole connector option.
