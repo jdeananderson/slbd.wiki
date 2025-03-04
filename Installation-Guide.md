@@ -17,6 +17,15 @@ Customize a pre-made script to [[get a Windows VM to boot on your cluster|Boot W
 Use pre-made scripts to [[build the Guacamole client and server code | Build and test Guacamole]] and test for RDP connectivity to VM.  This will also not be in a Slurm job.
 
 ## Get Windows jobs running in Open OnDemand
+The following instructions will assist with getting your VM running in a Open OnDemand job in a secure, network namespace with file access.
+
+The following should apply if these steps are completed correctly:
+- All job processes will run in a network namespace
+- The Windows VM will only be accessible through 7lbd connectors
+- The Windows VM change the shared user account password at boot
+- The guacd container will be isolated in the network namespace
+- Samba will be accessible from the VM in the network namespace
+
 ### Install ISO NETNS Spank Plugin
 Install, configure, and test the [[ISO NETNS plugin|ISO NETNS plugin]] to create a network namespace for Slurm jobs.
 
