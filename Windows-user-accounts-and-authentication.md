@@ -15,4 +15,7 @@ There are some definite advantages and disadvantages to having all users share o
 If all users log into the VM as user1, how can they access their files as themselves?  This situation is handled by smbd running as the user in a network name space as explained in [[this article|User-File-Access]].
 
 ### Active directory
-With this 7lbd setup, there is no need for an active directory.    
+With this 7lbd setup, there is no need for an active directory.   
+
+### My institution doesn't allow shared accounts.
+There can be many good reasons for this type of policy.  Before discounting 7lbd and deciding that it would not be allowed at your institution, discuss how Windows in this situation is nothing more than a large container running software.  Users have no network access from within this application, and they cannot make any lasting changes to it.  (The VM is read-only.)  All a user can do is change files on their network drives.  It is no different than if they logged in and used Matlab or VSCode on your systems.  There are still logs on the hosts, on the job schedulers, web servers, Open OnDemand application, file servers, etc, same as for any of your other Open OnDemand applications. 
