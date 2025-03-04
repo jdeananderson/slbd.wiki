@@ -8,7 +8,7 @@ Running your VM read-only is part of the core functionality of 7lbd, but there a
 
 This might look something like this:
 
-```
+```bash
 echo "Starting VM..."
 #qemu-img create -f qcow2 -b /apps/.vd/w11_001.qcow2 -F qcow2 /tmp/${job_uuid}_win11_overlay_image.qcow2
 
