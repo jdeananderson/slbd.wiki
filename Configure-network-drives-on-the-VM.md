@@ -13,4 +13,5 @@ This won't look exceptionally great to our users, so let's edit the c:\windows\s
 Now our shares are accessible at the path \\orc\sharename, which represents for us, the "Office of Research Computing".
 
 Now as user1, in the File browser, right click on "This PC" and select "Map Network Drive"
+
 ![map_drive](https://github.com/user-attachments/assets/d324a52f-0946-4004-825b-1d9cb4628785)
