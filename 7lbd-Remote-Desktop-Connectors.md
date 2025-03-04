@@ -36,5 +36,4 @@ This method introduces a custom proxy server that allows Remmina, FreeRDP, or MS
 - **Performance and Features:** Performance and features depend on the RDP client used to connect.
 - **More Information:** See [xxxx] for details on the custom proxy server and client software.
 
-## How do these connectors contact listeners in a network namespace that has no external routes?
 
