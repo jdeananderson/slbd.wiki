@@ -1,5 +1,5 @@
 ## Connectors
-[[Connecting to a VM isolated in a network namespace |Connecting-to-a-VM-in-a-Network-Namespace-with-7lbd]]
+[[7lbd-Remote-Desktop-Connectors|7lbd-Remote-Desktop-Connectors]]
 
 [[Guacd-Connector|Guacd-Connector]]
 
