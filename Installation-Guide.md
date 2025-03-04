@@ -41,6 +41,7 @@ These next steps will all be changes that will need to be made permanent to the 
 ### Network drives
 [[Configure network drives on the VM|Configure network drives on the VM]] by creating persistent mapped drives and adding a hosts file to the VM since there is no DNS server.
 ### Windows licensing
+There are several options for activating Windows licensing
 ### Software installation
 
 ## TLS Proxy
