@@ -11,3 +11,7 @@
 [[Guacamole-Lite-Client|Guacamole-Lite-Client]]
 
 [[Guacd-Connector|Guacd-Connector]]
+
+[[VNC-Connector|VNC-Connector]]
+
+[[TLS-Proxy-Connector|TLS-Proxy-Connector
