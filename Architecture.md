@@ -12,4 +12,4 @@
 
 [[VNC-Connector|VNC-Connector]]
 
-[[TLS-Proxy-Connector|TLS-Proxy-Connector
+[[TLS-Proxy-Connector|TLS-Proxy-Connector]]
