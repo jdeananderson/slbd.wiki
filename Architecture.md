@@ -7,3 +7,7 @@
 [[Windows-Authentication|Windows-Authentication]]
 
 [[User-File-Access|User-File-Access]]
+
+[[Guacamole-Lite-Client|Guacamole-Lite-Client]]
+
+[[Guacd-Connector|Guacd-Connector]]
