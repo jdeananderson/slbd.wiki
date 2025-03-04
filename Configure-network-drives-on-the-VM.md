@@ -8,9 +8,9 @@ Among other things, this directive in the qemu setup states what IP address the 
 This won't look exceptionally great to our users, so let's edit the c:\windows\system32\drivers\etc\hosts file as Administrator and create an entry for 169.254.100.2.  This is the same concept as editing the /etc/hosts file in Linux as root.  In our case we added the following line at the end of the hosts file:
 ```
 169.254.100.2  orc
-```
-![map_drive](https://github.com/user-attachments/assets/d324a52f-0946-4004-825b-1d9cb4628785)
+``
 
 Now our shares are accessible at the path \\orc\sharename, which represents for us, the "Office of Research Computing".
 
 Now as user1, in the File browser, right click on "This PC" and select "Map Network Drive"
+![map_drive](https://github.com/user-attachments/assets/d324a52f-0946-4004-825b-1d9cb4628785)
