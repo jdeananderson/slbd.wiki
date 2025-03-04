@@ -14,5 +14,5 @@ There are some definite advantages and disadvantages to having all users share o
 ### User file access
 If all users log into the VM as user1, how can they access their files as themselves?  This situation is handled by smbd running as the user in a network name space as explained in [[this article|User-File-Access]].
 
-Active directory
-With this 7lbd setup, there is no need for an active directory
+### Active directory
+With this 7lbd setup, there is no need for an active directory.    
