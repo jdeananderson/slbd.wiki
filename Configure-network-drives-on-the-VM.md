@@ -12,5 +12,6 @@ This won't look exceptionally great to our users, so let's edit the c:\windows\s
 
 Now our shares are accessible at the path \\orc\sharename, which represents for us, the "Office of Research Computing".
 
-Now as user1, in the File browser, right click on "This PC" and select "Map Network Drive"
+Now as user1, in the File browser, right click on "This PC" and select "Map Network Drive".  Select a drive letter, fill in the path to your samba share (\\orc\sharename) and be sure to select "Reconnect at sign-in".  So for instance, if we set the h: drive to be \\orc\home, and in our samba config in OOD we set the "home" share to be \home\$USER, then the h: will be every user's own home folder on the Linux host, but inside the VM.  Repeat this process for as many shares as you need to set up.
+
 ![map_drive](https://github.com/user-attachments/assets/fd3bdc44-08d9-4c00-baf2-1116eaee7e65)
